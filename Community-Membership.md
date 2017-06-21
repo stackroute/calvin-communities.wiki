@@ -2,6 +2,13 @@
 
 Gives details
 
-## API's
+### API's
 
-1.
+1. Get all members in specified community
+2. Add members into a community
+3. Modify role of a members in a community
+4. Remove members from a community
+
+### URI
+
+
