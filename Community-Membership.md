@@ -19,7 +19,7 @@ Gives details
 
 ### URI Params
 
-      #### Required
+   #### Required
 
          domain[text]
 
