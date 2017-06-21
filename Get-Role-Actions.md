@@ -23,7 +23,7 @@ domainName:text
 ## Success Response:
 
 + code:200
-+ content:    [
++ content:   [
 	     {
              "domain":"prakhar",
              "role":"admin",
