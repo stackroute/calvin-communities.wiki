@@ -21,30 +21,29 @@ GET
 domainName:text
 
 ## Success Response:
-
-+ code:200
-+ content:   [
++     code:200
++     content:   [ 
 	     {
              "domain":"prakhar",
-             "role":"admin",
+              "role":"admin",
              "actions": {
                  "post": "post",
                  "guest": "true"
         },
         "toolId": "git"
 		
-	},
-       {
-        "domain":"prakhar",
-        "role":"moderator",
-        "actions": {
-            "post": "false",
-            "like": "true"
-        },
-        "toolId": "quora"
+    	},
+           {
+            "domain":"prakhar",
+             "role":"moderator",
+             "actions": {
+             "post": "false",
+             "like": "true"
+           },
+           "toolId": "quora"
 		
-	}
-]
+	    }
+       ] 
 
 ## Error Response:
 + code:500
@@ -68,19 +67,19 @@ domainName:text
 
 ## Success Response:
 
-+ code:200
-+ content:[
-    {
-        "role": "professor"
-    },
-    {
-        "role": "student"
-    }
-]
++     code:200
++     content:[
+        {
+            "role": "professor"
+        },
+        {
+            "role": "student"
+        }
+       ]
 
 ## Error Response:
-+ code:500
-+ content:please enter an existing domain
++     code:500
++     content:please enter an existing domain
 
 # POST domain,role,actions and toolid
 
@@ -92,7 +91,7 @@ POST
 
 ## Request Content
 
-[
+    [
 	{
         "domain":"prakhar",
         "role":"admin",
@@ -111,13 +110,13 @@ POST
         },
         "toolId": "quora"
 		
-	}
-]
+	    }
+    ]
 
 ## Success Response:
 
-+ code:200
-+ content:Added
++      code:200
++      content:Added
 
 ## Error Response:
 + code:500
@@ -142,10 +141,10 @@ role:text
 
 ## Success Response:
 
-+ code:200
-+ content:Updated
++     code:200
++     content:Updated
 
 ## Error Response:
-+ code:500
-+ content:{ error: 'Unexpected error occurred, please try again...!' }
++     code:500
++     content:{ error: 'Unexpected error occurred, please try again...!' }
 
