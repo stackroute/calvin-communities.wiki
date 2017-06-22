@@ -6,7 +6,7 @@ Gives details
 
 | API                                                         | Desc                                     |
 |:------------------------------------------------------------|:-----------------------------------------|
-| /membership/community/:domain/members                | Get all members in a specified community |
+| /membership/community/**:domain**/members                | Get all members in a specified community |
 | /membership/community/member/role                    | Add members into a community             |
 | /membership/member/:username/community/:domain/role  | Modify role of a member in a community   |
 | /membership/community/:domain/removemember/:username | Remove member from a community           |
@@ -15,11 +15,7 @@ Gives details
 
 ## URI
 
-    /api/v1/membership/community/:domain/members
-
-## Method
-
-    GET
+    HTTP GET /api/v1/membership/community/**:domain**/members
 
 ## URI Params
 
