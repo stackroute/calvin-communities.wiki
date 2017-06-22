@@ -1,13 +1,23 @@
 # Community Tools
 
 ## APIS
-1. GET all tools and their actions and activity events for a given domain
-2. GET all actions and activity events for a given tool of a domain 
-3. POST tools, actions and activity events for a particular domain 
-4. UPDATE actions and activity events for a given tool of a domain 
-5. DELETE actions for a given tool in a domain 
-6. DELETE activity events for a given tool in a domain 
-7. DELETE a tool from a domain 
+
+| API                                              | Desc                                     |
+|:--------------------------------------------|:-----------------------------------------------------------------------|
+| /communitymembership/**:domain**/members    |GET all tools and their actions and activity events for a given domain |
+| /communitymembership/**:domain**/members    | GET all actions and activity events for a given tool of a domain                 
+       |
+| /communitymembership/**:domain**/members    | POST tools, actions and activity events for a particular domain   
+       |
+| /communitymembership/**:domain**/members    | UPDATE actions and activity events for a given tool of a domain           
+       |
+| /communitymembership/**:domain**/members    | DELETE actions for a given tool in a domain                        
+       |
+| /communitymembership/**:domain**/members    | DELETE activity events for a given tool in a domain             
+       |
+| /communitymembership/**:domain**/members    | DELETE a tool from a domain                                     
+       |
+
 
 ## 1.GET all tools and their actions and activity events for a given domain
 ## URI
