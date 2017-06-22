@@ -4,7 +4,7 @@
 | API                                                | Desc                                                         |
 |:---------------------------------------------------|----------------------------------------------------------------------|
 | /memberrequests/:domain                     | Get all invite or request lists of particular domain          |
-| /memberrequests/:membership                 | Add the data when requests or invite occurred                 |
+| /memberrequests/membership                  | Add the data when requests or invite occurred                 |
 | /memberrequests/:domain/:person             | Update the status and member when the type is request         |
 | /memberrequests/:domain/:person             | Update the status when the type is invite                     |
 | /memberrequests/:domain/:person             | Delete the person if he rejected the request or invite        |
@@ -13,7 +13,7 @@
 ## 1.Get all invite or request lists of particular domain
 
 ## URI
-    HTTP GET /memberrequests
+    HTTP GET /memberrequests/:domain
 
 ## URI Params
   #### Required:
@@ -74,7 +74,7 @@
 ## 3.Update the status and member when the type is request
 
 ## URI
-    HTTP PATCH /memberrequests/
+    HTTP PATCH /memberrequests/:domain/:person
 
 ## URI Params
   #### Required:
@@ -101,7 +101,7 @@
 ## 4. Update the status when the type is invite
 
 ## URI
-    HTTP PATCH /memberrequests/
+    HTTP PATCH /memberrequests/:domain/:person
 
 ## URI Params
   #### Required:
@@ -127,7 +127,7 @@
 ## 5. Delete the person if he rejected the request or invite
 
 ## URI
-    HTTP DELETE /memberrequests/
+    HTTP DELETE /memberrequests/:domain/:person
 
 ## URI Params
   ## Required:
