@@ -5,7 +5,7 @@
 | API                                              | Desc                                     |
 |:--------------------------------------------|:-----------------------------------------------------------------------|
 | /communitytools/**:domainname**/    |GET all tools and their actions and activity events for a given domain |
-| /communitytools/**:domain**/**tool**    | GET all actions and activity events for a given tool of a domain|                       
+| /communitytools/**:domain**/:**tool**    | GET all actions and activity events for a given tool of a domain|                       
 | /communitytools/   | POST tools, actions and activity events for a particular domain|
 | /communitytools/**:domain**/**tool**    | UPDATE actions and activity events for a given tool of a domain|                
 | /communitytools/action/**:domain**/**tool**/**name**   | DELETE actions for a given tool in a domain |                            
