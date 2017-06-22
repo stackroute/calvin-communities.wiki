@@ -15,7 +15,7 @@ Gives details
 
 ## URI
 
-    HTTP GET /communitymembership/**:domain**/members
+    HTTP GET /communitymembership/:domain/members
 
 ## URI Params
 
