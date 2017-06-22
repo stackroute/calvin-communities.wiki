@@ -30,8 +30,7 @@
                 "painters.group"
             ]
         
-      
-    }
+ 
 
 ## Error Response
         Code : 404 NOT FOUND
