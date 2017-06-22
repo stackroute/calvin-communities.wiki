@@ -1,17 +1,17 @@
 # Community Tools
 
 ## APIS
-1. GET all tools for a given domain
-2. POST domain and its tools 
-3. UPDATE tools in a community 
-4. DELETE a tool from a domain  
+| API                                              | Desc                                     |
+|:--------------------------------------------|:-----------------------------------------------------------------------|
+| /tools/**:domainname**/    |GET all tools for a given domain |
+| /tools/    | POST domain and its tools|                       
+| /tools/**domain**   | UPDATE tools in a community |
+| /tools/**:domain**/**tool**    | DELETE a tool from a domain  |                
+      
 
 ## 1.GET all tools for a given domain
 ## URI
-    /api/v1/tools/:domainname
-
-## Method
-    GET
+    HTTP GET /api/v1/tools/:domainname
 
 ## URI Params
   ## Required:
@@ -21,8 +21,8 @@
       None
 
 ## Success Response:
-      Code : 200
-      Content : {
+##### Code : 200
+##### Content : {
     "domain": "writer.ny",
     "tools": [
         {
@@ -47,10 +47,7 @@
 
 ## 2.POST domain and its tools
 ## URI
-    /api/v1/tools/
-
-## Method
-    POST
+    HTTP POST /api/v1/tools/
 
 ## URI Params
   ## Required:
@@ -67,8 +64,8 @@
      ]
 
 ## Success Response:
-      Code : 200
-      Content : {message:'tools added'}
+##### Code : 200
+##### Content : {message:'tools added'}
 
 ## Error Response
         Code : 404 NOT FOUND
@@ -82,10 +79,7 @@
 
 ## 3. UPDATE tools in a community 
 ## URI
-    /api/v1/tools/:domain
-
-## Method
-    POST
+    HTTP PATCH /api/v1/tools/:domain
 
 ## URI Params
   ## Required:
@@ -95,8 +89,8 @@
       tool: "forum"
 
 ## Success Response:
-      Code : 200
-      Content : {message:'tool updated'}
+##### Code : 200
+##### Content : {message:'tool updated'}
 
 ## Error Response
         Code : 404 NOT FOUND
@@ -111,10 +105,7 @@
 
 ## 4. DELETE a tool from a domain
 ## URI
-    /api/v1/communitytools/:domain/:tool
-
-## Method
-    DELETE
+    HTTP DELETE /api/v1/communitytools/:domain/:tool
 
 ## URI Params
   ## Required:
@@ -124,8 +115,8 @@
 ## Data Params
      
 ## Success Response:
-      Code : 200
-      Content : {message:'Tool deleted'}
+##### Code : 200
+##### Content : {message:'Tool deleted'}
 
 ## Error Response
         Code : 404 NOT FOUND
