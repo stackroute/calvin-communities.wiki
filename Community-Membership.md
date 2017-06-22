@@ -4,10 +4,12 @@ Gives details
 
 ## API's
 
-    1. Get all members in a specified community---> /api/v1/membership/community/:domain/members
-    2. Add members into a community            ---> /api/v1/membership/community/member/role
-    3. Modify role of a member in a community  --->/api/v1/membership/member/:username/community/:domain/role
-    4. Remove member from a community          --->/api/v1/membership/community/:domain/removemember/:username
+| API                                                         | Desc                                     |
+|:------------------------------------------------------------|:-----------------------------------------|
+| /api/v1/membership/community/:domain/members                | Get all members in a specified community |
+| /api/v1/membership/community/member/role                    | Add members into a community             |
+| /api/v1/membership/member/:username/community/:domain/role  | Modify role of a member in a community   |
+| /api/v1/membership/community/:domain/removemember/:username | Remove member from a community           |
 
 ## Get member of a specified community
 
@@ -171,4 +173,3 @@ domain [text]
              or
    code      :  505 Internal server error
    Content   :  {'error : Unexpected error occured, please try again......!'}
-
