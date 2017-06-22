@@ -58,11 +58,12 @@
    
 
 ### Error Response:
-   code : 500 Internal Server error
+    code : 500 Internal Server error
     content : { error: 'error in operation,please try later ...!' }
   OR
     code : 500 Internal Server error
     content :{ error: 'unexpected error occured, please try again ...!' }
+
 ## 3. Update  tool incrementedby one of a particular Community
 
 ### URI:
@@ -80,11 +81,12 @@
    
 
 ### Error Response:
-   code : 500 Internal Server error
+    code : 500 Internal Server error
     content : { error: 'error in operation,please try later ...!' }
   OR
     code : 500 Internal Server error
     content :{ error: 'unexpected error occured, please try again ...!' }
+
 
 ## 4. Update  requests incrementedby one of a particular Community
 
@@ -103,7 +105,7 @@
    
 
 ### Error Response:
-   code : 500 Internal Server error
+    code : 500 Internal Server error
     content : { error: 'error in operation,please try later ...!' }
   OR
     code : 500 Internal Server error
@@ -126,11 +128,12 @@
    
 
 ### Error Response:
-   code : 500 Internal Server error
+    code : 500 Internal Server error
     content : { error: 'error in operation,please try later ...!' }
-  OR
+    OR
     code : 500 Internal Server error
     content :{ error: 'unexpected error occured, please try again ...!' }
+
 
 ## 6. Update  member decrementedby one  of a particular Community
 
@@ -149,9 +152,9 @@
    
 
 ### Error Response:
-   code : 500 Internal Server error
+    code : 500 Internal Server error
     content : { error: 'error in operation,please try later ...!' }
-  OR
+    OR
     code : 500 Internal Server error
     content :{ error: 'unexpected error occured, please try again ...!' }
 
@@ -195,11 +198,12 @@
    
 
 ### Error Response:
-   code : 500 Internal Server error
+    code : 500 Internal Server error
     content : { error: 'error in operation,please try later ...!' }
-  OR
+     OR
     code : 500 Internal Server error
     content :{ error: 'unexpected error occured, please try again ...!' }
+
 
 ## 9. Update  invitation  decrementedby  one of a particular Community
 
@@ -218,9 +222,9 @@
    
 
 ### Error Response:
-   code : 500 Internal Server error
+    code : 500 Internal Server error
     content : { error: 'error in operation,please try later ...!' }
-  OR
+    OR
     code : 500 Internal Server error
     content :{ error: 'unexpected error occured, please try again ...!' }
 
