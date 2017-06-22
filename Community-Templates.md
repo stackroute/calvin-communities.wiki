@@ -1,17 +1,17 @@
 ## APIs
- 1. Get the list of templates
- 2. Get the specified templates based on purpose 
- 3. Get the specified templates based on template name
+
+| API                                              | Desc                                            |
+|:-------------------------------------------------|:------------------------------------------------|
+| /communitytemplates/                             | Get the list of templates                       |
+| /communitytemplates/**:?purpose=purpose          | Get the specified templates on purpose          |
+| /communitytemplates/**:templatename              | Get the specified template on template name     |
+
 
 ## 1. Get the list of templates
 
 ### URI
 
-      /communtitytemplates
-
-### Method
-
-      GET
+    HTTP GET /communitytemplates
 
 ### URL param
 
@@ -189,18 +189,20 @@
   
 ### Error Response:
 
+     code:404
+     content:{error: "Templates not found"}
+
+      OR
+     
      code:500
-     content:{error: "Unauthorised internal error occurred"}
+     content:{error: "Unauthorised internal error occurred..."}
+
 
 ## 2. Get the specified templates based on purpose
 
 ### URI
 
-      /communtitytemplates?purpose=purpose
-
-### Method
-
-      GET
+    HTTP GET /communitytemplates?purpose=purpose
 
 ### URL param
 
@@ -217,7 +219,8 @@
     {
         "name": "surgeon",
         "purpose": "medical",
-        "description": "This template will provides you the required tools and roles to create a medical community",
+        "description": "This template will provides you the required tools and roles to create a medical 
+                        community",
         "tags": [
             "medcare",
             "doctor"
@@ -299,15 +302,18 @@
      code:500
      content:{error: "Unauthorised internal error occurred"}
 
+     OR
+     
+     code:400
+     content:{error: "Bad request"}
+
+
 ## 3. Get the specified templates based on template name
+
 
 ### URI
 
-     /communtitytemplates/:templatename
-
-### Method
-
-     GET
+    HTTP GET /communitytemplates/:templatename
 
 ### URL param
 
@@ -320,7 +326,8 @@
     {
         "name": "surgeon",
         "purpose": "medical",
-        "description": "This template will provides you the required tools and roles to create a medical community",
+        "description": "This template will provides you the required tools and roles to create a medical 
+                        community",
         "tags": [
             "medcare",
             "doctor"
@@ -400,4 +407,9 @@
 
      code:500
      content:{error: "Unauthorised internal error occurred"}
+
+     OR
+     
+     code:400
+     content:{error: "Bad request"}
 
