@@ -4,19 +4,17 @@
 
 | API                                              | Desc                                     |
 |:--------------------------------------------|:-----------------------------------------------------------------------|
-| /communitytools/**:domainname**/    |GET all tools and their actions and activity events for a given domain |
-| /communitytools/**:domain**/:**tool**    | GET all actions and activity events for a given tool of a domain|                       
-| /communitytools/   | POST tools, actions and activity events for a particular domain|
-| /communitytools/**:domain**/**tool**    | UPDATE actions and activity events for a given tool of a domain|                
-| /communitytools/action/**:domain**/**tool**/**name**   | DELETE actions for a given tool in a domain |                            
-| /communitytools/event/**:domain**/**tool**/**name**   | DELETE activity events for a given tool in a domain |                   
-| /communitytools/**:domain**//**tool**    | DELETE a tool from a domain   |                                  
+| GET /communitytools/**:domainname**/tools    |GET all tools and their actions and activity events for a given domain |
+| GET /communitytools/**:domainname**/tools/**:toolid**    | GET all actions and activity events for a given tool of a domain|                       
+| POST /communitytools/**:domainname**/tools   | POST tools, actions and activity events for a particular domain|
+| PATCH /communitytools/**:domainname**/tools/**:toolid**   | ADD actions for a given tool of a domain|                                                               
+| DELETE /communitytools/**:domainname**/tools/**:toolid**    | DELETE a tool from a domain   |                                  
        
 
 
 ## 1.GET all tools and their actions and activity events for a given domain
 ## URI
-    HTTP GET /api/v1/communitytools
+    HTTP GET /api/v1/communitytools/:domainname/tools
 
 ## URI Params
   ### Required:
@@ -77,12 +75,12 @@
 
 ## 2.GET all actions and activity events for a given tool of a domain
 ## URI
-    HTTP GET /api/v1/communitytools/:domain/:tool
+    HTTP GET /api/v1/communitytools/:domainname/tools/:toolid
 
 ## URI Params
   ## Required:
-      domain[text]
-      tool[text]
+      domainname[text]
+      toolid[text]
 
 ## Data Params
       None
@@ -127,13 +125,13 @@
 
 ## 3. POST tools, actions and activity events for a particular domain
 ## URI
-    HTTP POST /api/v1/communitytools/
+    HTTP POST /api/v1/communitytools/:domainname/tools
 
 
 
 ## URI Params
   ## Required:
-      None
+      domainname[text]
 
 ## Data Params
       [
@@ -163,14 +161,13 @@
 
 ## 4. UPDATE actions and activity events for a given tool of a domain
 ## URI
-    HTTP PATCH /api/v1/communitytools/:domain/:tool
-
+    HTTP PATCH /api/v1/communitytools/:domainname/tools/:toolid
 
 
 ## URI Params
   ## Required:
-      domain[text]
-      tool[text]
+      domainname[text]
+      toolid[text]
 
 ## Data Params
       {        
@@ -178,7 +175,7 @@
      "events":"eventname"
     }
 ## Success Response:
-##### Code : 201
+##### Code : 202
 
 ##### Content   : {message:'Tool modified'}
 
@@ -192,78 +189,23 @@
         Code : 505 Internal Server error
         Content :{error: 'Internal Error occured'}
 
-## 5. DELETE actions for a given tool in a domain
+
+
+## 5. DELETE a tool from a domain
 ## URI
-    HTTP DELETE  /api/v1/communitytools/action/:domain/:tool/:name
+    HTTP DELETE  /api/v1/communitytools/:domainname/tools/:toolid
 
 
 ## URI Params
   ## Required:
-      domain[text]
-      tool[text]
-      name[text]
+      domainname[text]
+      toolid[text]
 
 ## Data Params
      None
 
 ## Success Response:
-##### Code : 200
-
-##### Content  : {message:'deleted'}
-
-## Error Response
-        Code : 404 NOT FOUND
-        Content : { error: 'Unexpected error occurred, please try again...!' }
-      OR
-        Code : 505 Internal Server error
-        Content :{error:'Please enter a valid tool name'}
-      OR
-        Code : 505 Internal Server error
-        Content :{error: 'Internal Error occured'}
-
-## 6. DELETE activity events for a given tool in a domain
-## URI
-    HTTP DELETE /api/v1/communitytools/event/:domain/:tool/:name
-
-## URI Params
-  ## Required:
-      domain[text]
-      tool[text]
-      name[text]
-
-## Data Params
-     None
-
-## Success Response:
-##### Code : 200
-
-##### Content  : {message:'deleted'}
-
-## Error Response
-        Code : 404 NOT FOUND
-        Content : { error: 'Unexpected error occurred, please try again...!' }
-      OR
-        Code : 505 Internal Server error
-        Content :{error:'Please enter a valid tool name'}
-      OR
-        Code : 505 Internal Server error
-        Content :{error: 'Internal Error occured'}
-
-## 7. DELETE a tool from a domain
-## URI
-    HTTP DELETE  /api/v1/communitytools/:domain/:tool
-
-
-## URI Params
-  ## Required:
-      domain[text]
-      tool[text]
-
-## Data Params
-     None
-
-## Success Response:
-##### Code : 200
+##### Code : 204
 
 ##### Content  : {message:'deleted'}
 
