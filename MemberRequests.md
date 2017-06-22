@@ -1,13 +1,13 @@
 # Memberrequests
 
 ### APIs
-| API                                                | Request  | Desc                                                         |
-|:---------------------------------------------------|----------|:-------------------------------------------------------------|
-| /api/v1/memberrequests                             | GET      |Get all invite or request lists of particular domain          |
-| /api/v1/memberrequests/membership                  | POST     |Add the data when requests or invite occured                  |
-| /api/v1/memberrequests/domain/person               | PATCH    |Update the status and member when the type is request         |
-| /api/v1/memberrequests/domain/person               | PATCH    |Update the status when the type is invite                     |
-| /api/v1/memberrequests/domain/person               | DELETE   | Delete the person if he rejected the request or invite       |
+| API                                                | Desc                                                         |
+|:---------------------------------------------------|----------------------------------------------------------------------|
+| /api/v1/memberrequests                             | Get all invite or request lists of particular domain          |
+| /api/v1/memberrequests/membership                  | Add the data when requests or invite occured                  |
+| /api/v1/memberrequests/domain/person               | Update the status and member when the type is request         |
+| /api/v1/memberrequests/domain/person               | Update the status when the type is invite                     |
+| /api/v1/memberrequests/domain/person               | Delete the person if he rejected the request or invite       |
 
 
 ## 1.Get all invite or request lists of particular domain
