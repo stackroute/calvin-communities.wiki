@@ -1,0 +1,133 @@
+## Communities
+
+### APIs
+| API                                   | Request  | Desc                                     |
+|:--------------------------------------|----------|:-----------------------------------------|
+| /communities                          | POST     | Add Details to create a new Community    |
+| /communities/:domain                  | GET      | Get Details of a particular Community    |
+| /communities/:domain                  | PATCH    | Update Details of a particular Community |
+
+##  1. Add Details to create a new Community
+
+### URI:
+    HTTP POST /communities
+
+### URI Params:
+    Required: None 
+
+### Data Params:
+    Required: None 
+
+### Success Response:
+    code: 201
+    content: [
+    {
+        "domain": "illuminati",
+        "avatar": "/abcdefghi.jpg",
+        "createdby": "prakhar",
+        "createdon": "2017-06-22T03:32:11.413Z",
+        "description": "this is the second community",
+        "name": "Digital by wipro",
+        "owner": "prakhar",
+        "purpose": "medical",
+        "roles": ["Admin", "moderator"],
+        "tags": [
+            "first",
+            "second"
+        ],
+        "status": "Active",
+        "template": "surgeon",
+        "updatedby": "prakhar",
+        "updatedon": "2017-06-22T03:32:11.413Z",
+        "visibility": "Public"
+    }
+]
+
+### Error Response:
+    code: 500
+    error: 
+    'Error in operation, try again later'
+
+## 2. Get Details of a particular Community
+
+### URI:
+    HTTP GET /communities/:domain
+
+### URI Params:
+    Required: domain[text]
+
+### Data Params:
+    Required: None
+
+### Success Response:
+    code: 200
+    content: this domain is available for registration
+        OR
+    content: [
+    {
+        "domain": "illuminati",
+        "avatar": "/abcdefghi.jpg",
+        "createdby": "prakhar",
+        "createdon": "2017-06-22T03:32:11.413Z",
+        "description": "this is the second community",
+        "name": "Digital by wipro",
+        "owner": "prakhar",
+        "purpose": "medical",
+        "roles": ["Admin", "moderator"],
+        "tags": [
+            "first",
+            "second"
+        ],
+        "status": "Active",
+        "template": "surgeon",
+        "updatedby": "prakhar",
+        "updatedon": "2017-06-22T03:32:11.413Z",
+        "visibility": "Public"
+    }
+]
+
+### Error Response:
+    code: 500
+    error:
+    'Error in operation, try again later'
+
+## 3. Update Details of a particular Community
+
+### URI:
+    HTTP PATCH /communities/:domain
+
+### URI Params:
+    Required: domain[text]
+
+### Data Params:
+    Required: None
+
+### Success Response:
+    code: 202
+    content: [
+    {
+        "domain": "illuminati",
+        "avatar": "/abcdefghi.jpg",
+        "createdby": "prakhar",
+        "createdon": "2017-06-22T03:32:11.413Z",
+        "description": "this is the second community",
+        "name": "Digital by wipro",
+        "owner": "prakhar",
+        "purpose": "medical",
+        "roles": ["Admin", "moderator"],
+        "tags": [
+            "first",
+            "second"
+        ],
+        "status": "Active",
+        "template": "surgeon",
+        "updatedby": "prakhar",
+        "updatedon": "2017-06-22T03:32:11.413Z",
+        "visibility": "Public"
+    }
+]
+
+### Error Response:
+    code: 500
+    error:
+    'Error in operation, try again later'
