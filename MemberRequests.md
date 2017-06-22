@@ -13,7 +13,7 @@
 ## 1.Get all invite or request lists of particular domain
 
 ## URI
-    /api/v1/memberrequests
+    /memberrequests
 
 ## Method
     GET
