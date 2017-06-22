@@ -138,8 +138,7 @@
         {
     "toolId": "sermo",
     "actions": ["postmesage", "read", "Likemessage", "edit", "share"],
-    "activityEvents": ["newannouncement", "like", "remove"],
-    "domain" :"stackroute.ny"
+    "activityEvents": ["newannouncement", "like", "remove"]
      }
      ]
 
