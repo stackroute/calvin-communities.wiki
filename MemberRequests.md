@@ -3,20 +3,17 @@
 ### APIs
 | API                                                | Desc                                                         |
 |:---------------------------------------------------|----------------------------------------------------------------------|
-| /api/v1/memberrequests                             | Get all invite or request lists of particular domain          |
-| /api/v1/memberrequests/membership                  | Add the data when requests or invite occured                  |
-| /api/v1/memberrequests/domain/person               | Update the status and member when the type is request         |
-| /api/v1/memberrequests/domain/person               | Update the status when the type is invite                     |
-| /api/v1/memberrequests/domain/person               | Delete the person if he rejected the request or invite       |
+| /memberrequests                             | Get all invite or request lists of particular domain          |
+| /memberrequests/membership                  | Add the data when requests or invite occured                  |
+| /memberrequests/domain/person               | Update the status and member when the type is request         |
+| /memberrequests/domain/person               | Update the status when the type is invite                     |
+| /memberrequests/domain/person               | Delete the person if he rejected the request or invite        |
 
 
 ## 1.Get all invite or request lists of particular domain
 
 ## URI
-    /memberrequests
-
-## Method
-    GET
+    HTTP GET /memberrequests
 
 ## URI Params
   #### Required:
@@ -48,10 +45,7 @@
 ## 2.Add the data when requests or invite occured
 
 ## URI
-    /api/v1/memberrequests/membership
-
-## Method
-    POST
+    HTTP POST /memberrequests/membership
 
 ## URI Params
     /membership
@@ -80,10 +74,7 @@
 ## 3.Update the status and member when the type is request
 
 ## URI
-    /api/v1/memberrequests/
-
-## Method
-    PATCH
+    HTTP PATCH /memberrequests/
 
 ## URI Params
   #### Required:
@@ -110,10 +101,7 @@
 ## 4. Update the status when the type is invite
 
 ## URI
-    /api/v1/memberrequests/
-
-## Method
-    PATCH
+    HTTP PATCH /memberrequests/
 
 ## URI Params
   #### Required:
@@ -139,10 +127,7 @@
 ## 5. Delete the person if he rejected the request or invite
 
 ## URI
-    /api/v1/memberrequests/
-
-## Method
-    DELETE
+    HTTP DELETE /memberrequests/
 
 ## URI Params
   ## Required:
