@@ -1,4 +1,4 @@
-## Communities
+* APIs For Creation of new community, Getting Details for a particular Community, Updating Details of a particular Community
 
 ### APIs
 | API                                   | Request  | Desc                                     |
@@ -41,7 +41,7 @@
         "updatedon": "2017-06-22T03:32:11.413Z",
         "visibility": "Public"
     }
-]
+    ]
 
 ### Error Response:
     code: 500
@@ -84,7 +84,7 @@
         "updatedon": "2017-06-22T03:32:11.413Z",
         "visibility": "Public"
     }
-]
+    ]
 
 ### Error Response:
     code: 500
@@ -125,7 +125,7 @@
         "updatedon": "2017-06-22T03:32:11.413Z",
         "visibility": "Public"
     }
-]
+    ]
 
 ### Error Response:
     code: 500
