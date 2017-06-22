@@ -11,7 +11,7 @@ Gives details
 | /communitymembership/**:domain**/members         | Modify role of a members in a community  |
 | /communitymembership/**:domain**/members         | Remove members from a community          |
 
-## Get member of a specified community
+## 1. Get member of a specified community
 
 ## URI
 
