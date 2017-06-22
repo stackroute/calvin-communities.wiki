@@ -3,8 +3,8 @@
 | API                                              | Desc                                            |
 |:-------------------------------------------------|:------------------------------------------------|
 | /communitytemplates/                             | Get the list of templates                       |
-| /communitytemplates/**:?purpose=purpose          | Get the specified templates on purpose          |
-| /communitytemplates/**:templatename              | Get the specified template on template name     |
+| /communitytemplates/**:?purpose**=purpose        | Get the specified templates on purpose          |
+| /communitytemplates/**:templatename**            | Get the specified template on template name     |
 
 
 ## 1. Get the list of templates
@@ -15,11 +15,11 @@
 
 ### URL param
 
-    None
+    Required : None
 
 ### Data param
 
-     None
+     Required : None
 
 ### Success Response:
 
@@ -206,11 +206,11 @@
 
 ### URL param
 
-    None
+    Required : None
 
 ### Data param
 
-     purpose = [string]
+     Required : purpose = [string]
 
 ### Success Response:
 
@@ -317,7 +317,11 @@
 
 ### URL param
 
-     templatename = [string]
+     Required : templatename = [string]
+
+### Data Param
+
+     Required : None
 
 ### Success Response
 
