@@ -4,28 +4,28 @@ Gives details
 
 ## API's
 
-| API                                                         | Desc                                     |
-|:------------------------------------------------------------|:-----------------------------------------|
-| /membership/community/**:domain**/members                | Get all members in a specified community |
-| /membership/community/member/role                    | Add members into a community             |
-| /membership/member/:username/community/:domain/role  | Modify role of a member in a community   |
-| /membership/community/:domain/removemember/:username | Remove member from a community           |
+| API                                              | Desc                                     |
+|:-------------------------------------------------|:-----------------------------------------|
+| /communitymembership/**:domain**/members         | Get all members in a specified community |
+| /communitymembership/**:domain**/members         | Add members into a community             |
+| /communitymembership/**:domain**/members         | Modify role of a members in a community  |
+| /communitymembership/**:domain**/members         | Remove members from a community          |
 
 ## Get member of a specified community
 
 ## URI
 
-    HTTP GET /api/v1/membership/community/:domain/members
+    HTTP GET /communitymembership/**:domain**/members
 
 ## URI Params
 
    ### Required
 
-    domain[text]
+    domain[text] 
 
 ## Data Params
 
-    None
+    
 
 ## Success Response
 
@@ -46,11 +46,11 @@ Gives details
 
 ## Error Response
 
-   code      :  404 NOT FOUND
-   Content   :  {'error : Error in operation'}             
-             or
-   code      :  505 Internal server error
-   Content   :  {'error : Unexpected error occured, please try again......!'}
+    Code      :  404 NOT FOUND
+    Content   :  {'error : Error in operation'}             
+      or
+    Code      :  505 Internal server error
+    Content   :  {'error : Unexpected error occured, please try again......!'}
 
 # 2 . Add members into community 
 
