@@ -3,11 +3,11 @@
 ### APIs
 | API                                                | Desc                                                         |
 |:---------------------------------------------------|----------------------------------------------------------------------|
-| /memberrequests                             | Get all invite or request lists of particular domain          |
-| /memberrequests/membership                  | Add the data when requests or invite occured                  |
-| /memberrequests/domain/person               | Update the status and member when the type is request         |
-| /memberrequests/domain/person               | Update the status when the type is invite                     |
-| /memberrequests/domain/person               | Delete the person if he rejected the request or invite        |
+| /memberrequests/:domain                     | Get all invite or request lists of particular domain          |
+| /memberrequests/:membership                 | Add the data when requests or invite occurred                 |
+| /memberrequests/:domain/:person             | Update the status and member when the type is request         |
+| /memberrequests/:domain/:person             | Update the status when the type is invite                     |
+| /memberrequests/:domain/:person             | Delete the person if he rejected the request or invite        |
 
 
 ## 1.Get all invite or request lists of particular domain
