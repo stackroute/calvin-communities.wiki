@@ -6,10 +6,10 @@ Gives details
 
 | API                                                         | Desc                                     |
 |:------------------------------------------------------------|:-----------------------------------------|
-| /api/v1/membership/community/:domain/members                | Get all members in a specified community |
-| /api/v1/membership/community/member/role                    | Add members into a community             |
-| /api/v1/membership/member/:username/community/:domain/role  | Modify role of a member in a community   |
-| /api/v1/membership/community/:domain/removemember/:username | Remove member from a community           |
+| /membership/community/:domain/members                | Get all members in a specified community |
+| /membership/community/member/role                    | Add members into a community             |
+| /membership/member/:username/community/:domain/role  | Modify role of a member in a community   |
+| /membership/community/:domain/removemember/:username | Remove member from a community           |
 
 ## Get member of a specified community
 
