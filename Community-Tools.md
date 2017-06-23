@@ -8,7 +8,9 @@
 | GET /communitytools/**:domainname**/tools/**:toolid**    | GET all actions and activity events for a given tool of a domain|                       
 | POST /communitytools/**:domainname**/tools   | POST tools, actions and activity events for a particular domain|
 | PATCH /communitytools/**:domainname**/tools/**:toolid**   | ADD actions for a given tool of a domain|                                                               
-| DELETE /communitytools/**:domainname**/tools/**:toolid**    | DELETE a tool from a domain   |                                  
+| DELETE /communitytools/**:domainname**/tools/**:toolid**    | DELETE a tool from a domain   |   
+| DELETE /communitytools/**:domainname**/tools/**:toolid**/action/:**name**    | DELETE action of a tool from a domain   |  
+                               
        
 
 
@@ -207,6 +209,35 @@
 ##### Code : 204
 
 ##### Content  : {message:'deleted'}
+
+## Error Response
+        Code : 404 NOT FOUND
+        Content : { error: 'Unexpected error occurred, please try again...!' }
+      OR
+        Code : 505 Internal Server error
+        Content :{error:'Please enter a valid tool name'}
+      OR
+        Code : 505 Internal Server error
+        Content :{error: 'Internal Error occured'}
+
+## 5. DELETE acton of a tool from a domain
+## URI
+    HTTP DELETE  /api/v1/communitytools/:domainname/tools/:toolid/action/:name
+
+
+## URI Params
+  ## Required:
+      domainname[text]
+      toolid[text]
+      name[text]
+
+## Data Params
+     None
+
+## Success Response:
+##### Code : 204
+
+##### Content  : {message:'action deleted'}
 
 ## Error Response
         Code : 404 NOT FOUND
