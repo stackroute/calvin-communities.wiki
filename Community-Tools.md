@@ -220,7 +220,7 @@
         Code : 505 Internal Server error
         Content :{error: 'Internal Error occured'}
 
-## 5. DELETE acton of a tool from a domain
+## 6. DELETE action of a tool from a domain
 ## URI
     HTTP DELETE  /api/v1/communitytools/:domainname/tools/:toolid/action/:name
 
