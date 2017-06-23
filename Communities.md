@@ -3,14 +3,14 @@
 ### APIs
 | API                                   | Request  | Desc                                     |
 |:--------------------------------------|----------|:-----------------------------------------|
-| /communities                          | POST     | Add Details to create a new Community    |
-| /communities/:domain                  | GET      | Get Details of a particular Community    |
+| /communities/:domain                  | POST     | Add Details to create a new Community    |
+| /communities/:domain?counter          | GET      | Get Details of a particular Community    |
 | /communities/:domain                  | PATCH    | Update Details of a particular Community |
 
 ##  1. Add Details to create a new Community
 
 ### URI:
-    HTTP POST /communities
+    HTTP POST /communities/:domain
 
 ### URI Params:
     Required: None 
@@ -51,13 +51,13 @@
 ## 2. Get Details of a particular Community
 
 ### URI:
-    HTTP GET /communities/:domain
+    HTTP GET /communities/:domain?counter=<true/false>
 
 ### URI Params:
     Required: domain[text]
 
 ### Data Params:
-    Required: None
+    Required: counter=true/false
 
 ### Success Response:
     code: 200
@@ -83,6 +83,12 @@
         "updatedby": "prakhar",
         "updatedon": "2017-06-22T03:32:11.413Z",
         "visibility": "Public"
+    },
+    {
+        "invitations": "5",
+        "members": "9",
+        "requests": "6",
+        "tools": "2"
     }
     ]
 
