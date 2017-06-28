@@ -206,7 +206,7 @@
      None
 
 ## Success Response:
-##### Code : 204
+##### Code : 200
 
 ##### Content  : {message:'deleted'}
 
@@ -235,7 +235,7 @@
      None
 
 ## Success Response:
-##### Code : 204
+##### Code : 200
 
 ##### Content  : {message:'action deleted'}
 
