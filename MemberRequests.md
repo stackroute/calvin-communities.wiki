@@ -65,8 +65,8 @@
     Content : { message : Inserted } 
  
 ## Error Response
-    Code    : 204 NOT FOUND
-    Content : {error : Error in operation}
+    Code    : 404 NOT FOUND
+    Content : {error: 'Please enter valid values!!'}
       OR
     Code    : 505 Internal Server error
     Content : {error: 'Unexpected error occurred, please try again...!' } 
@@ -92,8 +92,8 @@
     Content : {message : "Updated" }  
 
 ## Error Response
-    Code    : 304 NOT Modified
-    Content : {error : Error in operation}
+    Code    : 404 NOT Modified
+    Content : {error: 'Not updated due to invalid values'}
       OR
     Code    : 505 Internal Server error
     Content : {error: 'Unexpected error occurred, please try again...!' }
@@ -118,8 +118,8 @@
     Content : {message : "Updated" }  
 
 ## Error Response
-    Code : 304 NOT Modified
-    Content : {error : Error in operation}
+    Code : 404 NOT Modified
+    Content : {error: 'Not updated due to invalid values'}
       OR
     Code : 505 Internal Server error
     Content : {error: 'Unexpected error occurred, please try again...!' }
@@ -139,7 +139,7 @@
 
 ## Error Response
     Code : 404 NOT Found
-    Content : {error : Error in operation}
+    Content : {error: 'Unable to delete the domain and person'}
       OR
     Code : 505 Internal Server error
     Content : {error: 'Unexpected error occurred, please try again...!' 
