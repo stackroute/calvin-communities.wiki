@@ -38,7 +38,5 @@
       OR
         Code : 505 Internal Server error
         Content :{error:'Please enter a valid tool name'}
-      OR
-        Code : 505 Internal Server error
-        Content :{error: 'Internal Error occured'}
+     
 
