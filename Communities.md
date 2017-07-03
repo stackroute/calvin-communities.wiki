@@ -120,6 +120,19 @@
 
 ### Data Params:
     Required: None
+    body: 
+    {
+    "name": "Digital by wipro",
+    "avatar": "/abcdefghi.jpg",
+    "description": "this is the second community",
+    "visibility": "Public",
+    "tags": [ 
+        "first",
+        "second"
+      ],
+    "updatedby": "prakhar",
+    "status": "Active"
+    }
 
 ### Success Response:
     code: 202
