@@ -4,10 +4,10 @@
 | API                                                | Desc                                                         |
 |:---------------------------------------------------|----------------------------------------------------------------------|
 | /memberrequests/:domain                     | Get all invite or request lists of particular domain          |
-| /memberrequests/membership                  | Add the data when requests or invite occurred                 |
-| /memberrequests/:domain/:person             | Update the status and member when the type is request         |
-| /memberrequests/:domain/:person             | Update the status when the type is invite                     |
-| /memberrequests/:domain/:person             | Delete the person if he rejected the request or invite        |
+| /memberrequests/:domain                     | Add the data when requests or invite occurred                 |
+| /memberrequests/:domain/person/:person             | Update the status and member when the type is request         |
+| /memberrequests/:domain/person/:person             | Update the status when the type is invite                     |
+| /memberrequests/:domain/person/:person             | Delete the person if he rejected the request or invite        |
 
 
 ## 1.Get all invite or request lists of particular domain
@@ -45,10 +45,10 @@
 ## 2.Add the data when requests or invite occured
 
 ## URI
-    HTTP POST /memberrequests/membership
+    HTTP POST /memberrequests/:domain
 
 ## URI Params
-    /membership
+    /:domain
 
 ## Data Params
   #### Content : 
@@ -74,11 +74,11 @@
 ## 3.Update the status and member when the type is request
 
 ## URI
-    HTTP PATCH /memberrequests/:domain/:person
+    HTTP PATCH /memberrequests/:domain/person/:person
 
 ## URI Params
   #### Required:
-          domain[text]/person[text]
+          domain[text]/person/:person[text]
 
 ## Data Params
   #### Content : 
@@ -101,11 +101,11 @@
 ## 4. Update the status when the type is invite
 
 ## URI
-    HTTP PATCH /memberrequests/:domain/:person
+    HTTP PATCH /memberrequests/:domain/person/:person
 
 ## URI Params
   #### Required:
-      domain[text]/person[text]
+      domain[text]/person/:person[text]
 
 ## Data Params
   #### Content : 
@@ -127,11 +127,11 @@
 ## 5. Delete the person if he rejected the request or invite
 
 ## URI
-    HTTP DELETE /memberrequests/:domain/:person
+    HTTP DELETE /memberrequests/:domain/person/:person
 
 ## URI Params
   ## Required:
-      domain[text]/person[text]
+      domain[text]/person/:person[text]
 
 ## Success Response:
     Code : 200
