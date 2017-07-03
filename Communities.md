@@ -16,7 +16,20 @@
     Required: None 
 
 ### Data Params:
-    Required: None 
+    Required:
+    body: {
+        "description": "this is the second community",
+        "name": "Digital by wipro",
+        "owner": "prakhar",
+        "purpose": "medical",
+        "tags": [
+            "first",
+            "second"
+        ],
+        "status": "Active",
+        "template": "surgeon",
+        "visibility": "Public"
+    }
 
 ### Success Response:
     code: 201
