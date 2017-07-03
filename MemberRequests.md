@@ -37,7 +37,7 @@
 
 ## Error Response
     Code    : 404 NOT FOUND
-    Content : {error : Error in operation}
+    Content : {error: 'please enter valid name!!'}
       OR
     Code    : 505 Internal Server error
     Content : {error: 'Unexpected error occurred, please try again...!' } 
