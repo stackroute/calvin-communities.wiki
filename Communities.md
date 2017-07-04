@@ -100,7 +100,7 @@
         "requests": "6",
         "tools": "2"
     }
-     OR when counter = false
+     OR when counter = false OR doesn't exist
     {
         "domain": "illuminati",
         "avatar": "/abcdefghi.jpg",
