@@ -101,7 +101,7 @@
         "tools": "2"
     }
      OR when counter = false
-{
+    {
         "domain": "illuminati",
         "avatar": "/abcdefghi.jpg",
         "createdby": "prakhar",
