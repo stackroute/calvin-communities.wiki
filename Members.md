@@ -1,31 +1,28 @@
-# Members
+# Membership
+
+Gives details
 
 ## API's
 
-    1. Get all community for a specified members ---> /api/v1/members/community/:domain/members
-    2. Add members into a community              ---> /api/v1/members/member/community/role
-    3. Modify role of a member in a community    --->/api/v1/members/community/:domain/role/member/:username
-    4. Remove member from a community            --->/api/v1/members/removemember/:username/community/:domain
+| API                                              | Desc                                     |
+|:-------------------------------------------------|:-----------------------------------------|
+| GET /membership/**:username**/communities         | Get all communities for a specified member |
 
-## Get member of a specified community
+## 1.Get all communities for a specified member
 
 ## URI
 
-    /api/v1/membership/community/:domain/members
-
-## Method
-
-    GET
+    HTTP GET /membership/**:username**/communities
 
 ## URI Params
 
    ### Required
 
-    username[text]
+    username[text] 
 
 ## Data Params
 
-    None
+    
 
 ## Success Response
 
@@ -38,130 +35,16 @@
                   "role"     : "Admin"
                 },
                 {
-                  "username" : "Stack-route",
-                   "role"     : "Moderator"
+                  "domain" : "stack-route",
+                   "role"     :"Moderator"
                  }
                ]
 
 
 ## Error Response
 
-   code      :  404 NOT FOUND
-   Content   :  {'error : Error in operation'}             
-             or
-   code      :  505 Internal server error
-   Content   :  {'error : Unexpected error occured, please try again......!'}
-
-# 2 . Add member into community 
-
- ## URI
- 
-     /api/v1/members/member/community/role
-
-## Method 
-
-  POST
-
-## URI Params
-
-  member/community/role
-
-## Data Params
-
- ### Content : 
-               
-                {
-                  "domain"   : "Wipro",
-                  "username" : "Aravindh",
-                  "role"     : "Admin"
-                }
-
-## Success Response
-
-   Code    : 200
-   Content: {message : Member Added}
-
-## Error Response
-
-
-   code      :  404 NOT FOUND
-   Content   :  {'error : Error in operation'}           
-             or
-   code      :  505 Internal server error
-   Content   :  {'error : Unexpected error occured, please try again......!'}
-
-# 3. Modify member role in specified community
-
- ## URI
- 
-     /api/v1/members/community/:domain/role/member/:username
-## Method 
-
-  PATCH
-
-## URI Params
-
-/community/:domain/role/member/:username
-
-## Data Params
-  username [text]
-domain [text]
- ### Content : 
-               
-                {
-                  "role"     : "Admin"
-                }
-                
-
-## Success Response
-
-   Code    : 200
-   Content: {message : Modified}
-
-## Error Response
-
-
-   code      :  404 NOT FOUND
-   Content   :  {'error : Error in operation'}           
-             or
-   code      :  505 Internal server error
-   Content   :  {'error : Unexpected error occured, please try again......!'}
-
-# 4. Remove member from  a specified community
-
- ## URI
- 
-     /api/v1/members/removemember/:username/community/:domain
-
-## Method 
-
-  PATCH
-
-## URI Params
-/removemember/:username/community/:domain
-
-## Data Params
- username [text]
-domain [text]
-
- ### Content : 
-               
-                {
-                  "role"     : "Admin"
-                }
-                
-
-## Success Response
-
-   Code    : 200
-   Content: {message : Modified}
-
-## Error Response
-
-
-   code      :  404 NOT FOUND
-   Content   :  {'error : Error in operation'}           
-             or
-   code      :  505 Internal server error
-   Content   :  {'error : Unexpected error occured, please try again......!'}
-
+    Code      :  404 NOT FOUND
+    Content   :  {'error : Error in operation'}             
+      or
+    Code      :  505 Internal server error
+    Content   :  {'error : Unexpected error occured, please try again......!'}
