@@ -212,6 +212,8 @@
 
      Required : purpose = [string]
 
+     If the query parameter is not mentioned, then /communitytemplates API will get called
+
 ### Success Response:
 
      code : 200
