@@ -56,7 +56,7 @@ Gives details
 
  ## URI
  
-    POST /communitymembership/:domain/members
+   HTTP POST /communitymembership/:domain/members
 
 ## URI Params
 
@@ -82,18 +82,18 @@ Gives details
 
 ## Error Response
 
+    Code      :  404 NOT FOUND
+    Content   :  {'error : Error in operation'}             
+      or
+    Code      :  505 Internal server error
+    Content   :  {'error : Unexpected error occured, please try again......!'}
 
-   code      :  404 NOT FOUND
-   Content   :  {'error : Error in operation'}           
-             or
-   code      :  505 Internal server error
-   Content   :  {'error : Unexpected error occured, please try again......!'}
 
 # 3. Modify member role in specified community
 
  ## URI
  
-    PATCH /communitymembership/:domain/members
+  HTTP  PATCH /communitymembership/:domain/members
 
 ## URI Params
 
@@ -117,15 +117,14 @@ Gives details
 
    Code    : 200
    Content: {message : Modified}
-
 ## Error Response
 
+    Code      :  404 NOT FOUND
+    Content   :  {'error : Error in operation'}             
+      or
+    Code      :  505 Internal server error
+    Content   :  {'error : Unexpected error occured, please try again......!'}
 
-   code      :  404 NOT FOUND
-   Content   :  {'error : Error in operation'}           
-             or
-   code      :  505 Internal server error
-   Content   :  {'error : Unexpected error occured, please try again......!'}
 
 # 4. Remove member from  a specified community
 
@@ -154,12 +153,11 @@ Gives details
 
    Code    : 200
    Content: {message : Memeber deleted}
-
 ## Error Response
 
+    Code      :  404 NOT FOUND
+    Content   :  {'error : Error in operation'}             
+      or
+    Code      :  505 Internal server error
+    Content   :  {'error : Unexpected error occured, please try again......!'}
 
-   code      :  404 NOT FOUND
-   Content   :  {'error : Error in operation'}           
-             or
-   code      :  505 Internal server error
-   Content   :  {'error : Unexpected error occured, please try again......!'}
