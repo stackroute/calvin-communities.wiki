@@ -56,35 +56,28 @@ Gives details
 
  ## URI
  
-     /api/v1/membership/community/member/role
-
-## Method 
-
-  POST
+    POST /communitymembership/:domain/members
 
 ## URI Params
 
-  /community/member/role
+   ### Required
+
+    domain[text] 
 
 ## Data Params
 
  ### Content : 
                [
                 {
-                  "domain"   : "Wipro",
                   "username" : "Aravindh",
                   "role"     : "Admin"
                 },
                 {
-                  "domain"   : "Wipro" 
                   "username" : "Ashok",
-                   "role"    : "Moderator"
+                   "role"     : "Moderator"
                  }
                ]
 
-## Success Response
-
-   Code    : 200
    Content: {message : Member Added}
 
 ## Error Response
@@ -100,26 +93,27 @@ Gives details
 
  ## URI
  
-     /api/v1/membership//member/:username/community/:domain/role
-## Method 
-
-  PATCH
+    PATCH /communitymembership/:domain/members
 
 ## URI Params
 
-  username [text]
-domain [text]
+   ### Required
+
+    domain[text] 
 
 ## Data Params
 
  ### Content : 
-               
+               [
                 {
+                  "username" : "Aravindh",
                   "role"     : "Admin"
-                }
-                
-
-## Success Response
+                },
+                {
+                  "username" : "Ashok",
+                   "role"     : "Moderator"
+                 }
+               ]
 
    Code    : 200
    Content: {message : Modified}
@@ -137,29 +131,29 @@ domain [text]
 
  ## URI
  
-     /api/v1/membership/community/:domain/removemember/:username/
-## Method 
-
-  PATCH
-
+     HTTP DELETE /communitymembership/:domain/members
 ## URI Params
 
-  username [text]
-domain [text]
+   ### Required
+
+    domain[text] 
 
 ## Data Params
 
  ### Content : 
-               
+               [
                 {
+                  "username" : "Aravindh",
                   "role"     : "Admin"
-                }
-                
-
-## Success Response
+                },
+                {
+                  "username" : "Ashok",
+                   "role"     : "Moderator"
+                 }
+               ]
 
    Code    : 200
-   Content: {message : Modified}
+   Content: {message : Memeber deleted}
 
 ## Error Response
 
