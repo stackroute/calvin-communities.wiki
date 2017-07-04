@@ -58,10 +58,10 @@ domainName:text
 
 
 
-#  get roles in a specified community (in a community what role exists)
+#  get distinct roles in a specified community (in a community what role exists)
 
 ## URI
-/communityrole/:domainName 
+/communityrole/:domainName?onlyroles=true 
 
 ## Method:
 GET
@@ -91,7 +91,7 @@ domainName:text
 # POST domain,role,actions and toolid
 
 ## URI
-communityrole/
+/communityroles/:domainname
 
 ## Method:
 POST
@@ -100,7 +100,6 @@ POST
 
     [
 	{
-        "domain":"prakhar",
         "role":"admin",
         "actions": {
             "post": "post",
@@ -109,7 +108,6 @@ POST
         "toolId": "git"		
 	},
        {
-        "domain":"prakhar",
         "role":"moderator",
         "actions": {
             "post": "false",
@@ -134,7 +132,7 @@ POST
 # Add/Update actions of a specified community
 
 ## URI
-/communityrole/:domainName/:role
+/communityroles/:domainname/roles/:rolename
 
 ## Method:
 Patch
