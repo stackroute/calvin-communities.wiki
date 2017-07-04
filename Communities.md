@@ -26,14 +26,13 @@
             "first",
             "second"
         ],
-        "status": "Active",
         "template": "surgeon",
         "visibility": "Public"
     }
 
 ### Success Response:
     code: 201
-    content: [
+    content: 
     {
         "domain": "illuminati",
         "avatar": "/abcdefghi.jpg",
@@ -54,7 +53,7 @@
         "updatedon": "2017-06-22T03:32:11.413Z",
         "visibility": "Public"
     }
-    ]
+    
 
 ### Error Response:
     code: 500
@@ -76,7 +75,7 @@
     code: 200
     content: this domain is available for registration
         OR
-    content: [
+    content: when counter = true
     {
         "domain": "illuminati",
         "avatar": "/abcdefghi.jpg",
@@ -96,14 +95,32 @@
         "updatedby": "prakhar",
         "updatedon": "2017-06-22T03:32:11.413Z",
         "visibility": "Public"
-    },
-    {
         "invitations": "5",
         "members": "9",
         "requests": "6",
         "tools": "2"
     }
-    ]
+     OR when counter = false
+{
+        "domain": "illuminati",
+        "avatar": "/abcdefghi.jpg",
+        "createdby": "prakhar",
+        "createdon": "2017-06-22T03:32:11.413Z",
+        "description": "this is the second community",
+        "name": "Digital by wipro",
+        "owner": "prakhar",
+        "purpose": "medical",
+        "roles": ["Admin", "moderator"],
+        "tags": [
+            "first",
+            "second"
+        ],
+        "status": "Active",
+        "template": "surgeon",
+        "updatedby": "prakhar",
+        "updatedon": "2017-06-22T03:32:11.413Z",
+        "visibility": "Public"
+     }
 
 ### Error Response:
     code: 500
@@ -136,7 +153,7 @@
 
 ### Success Response:
     code: 202
-    content: [
+    content: 
     {
         "domain": "illuminati",
         "avatar": "/abcdefghi.jpg",
@@ -157,7 +174,7 @@
         "updatedon": "2017-06-22T03:32:11.413Z",
         "visibility": "Public"
     }
-    ]
+    
 
 ### Error Response:
     code: 500
