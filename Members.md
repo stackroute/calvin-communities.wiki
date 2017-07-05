@@ -6,29 +6,26 @@ Gives details
 
 | API                                              | Desc                                     |
 |:-------------------------------------------------|:-----------------------------------------|
-| GET /membership/**:username**/communities         | Get all communities for a specified member |
+| GET /membership/**:username**                    | Get all communities for a specified member |
 
 ## 1.Get all communities for a specified member
 
 ## URI
 
-    HTTP GET /membership/**:username**/communities
+    HTTP GET /membership/:username
 
 ## URI Params
 
-   ### Required
-
-    username[text] 
+    Required: username[text] 
 
 ## Data Params
 
-    
+    Required: None 
 
 ## Success Response
 
-  ##### Code : 200
-
-   #### Content : 
+    Code : 200
+    Content : 
                [
                 {
                   "domain" : "wipro",
@@ -46,5 +43,5 @@ Gives details
     Code      :  404 NOT FOUND
     Content   :  {'error : Error in operation'}             
       or
-    Code      :  505 Internal server error
+    Code      :  500 Internal server error
     Content   :  {'error : Unexpected error occured, please try again......!'}
