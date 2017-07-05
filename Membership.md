@@ -1,6 +1,4 @@
 
-Gives details
-
 ## API's
 
 | API                                              | Desc                                     |
