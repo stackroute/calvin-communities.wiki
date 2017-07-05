@@ -1,6 +1,6 @@
 Welcome to the calvin-communities wiki!
 
-
+## APIs
 | METHOD | API                                                    | Description                                                            |
 |:-------|:-------------------------------------------------------|:-----------------------------------------------------------------------|
 | POST   | /communities/:domain                                   | Add Details to create a new Community                                  |
