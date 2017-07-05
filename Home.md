@@ -12,7 +12,7 @@ Welcome to the calvin-communities wiki!
 | DELETE | /communitymembership/:domain/members                   | Remove members from a community                                        |
 | GET    | /communitytemplates/                                   | Get the list of templates                                              |
 | GET    | /communitytemplates?purpose=purpose                    | Get the specified templates on purpose                                 |
-| GET    | /communitytemplates?templatename=name                  | Get the specified template on template name                            |
+| GET    | /communitytemplates/:templatename                      | Get the specified template on template name                            |
 | GET    | /communitytools/:domainname/tools                      | GET all tools and their actions and activity events for a given domain |
 | GET    | /communitytools/:domainname/tools/:toolid              | GET all actions and activity events for a given tool of a domain       |
 | POST   | /communitytools/:domainname/tools                      | POST tools, actions and activity events for a particular domain        |
