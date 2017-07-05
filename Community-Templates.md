@@ -2,9 +2,9 @@
 
 | API                                              | Desc                                            |
 |:-------------------------------------------------|:------------------------------------------------|
-| /communitytemplates/                             | Get the list of templates                       |
-| /communitytemplates/**:?purpose**=purpose        | Get the specified templates on purpose          |
-| /communitytemplates/**:templatename**            | Get the specified template on template name     |
+| GET/communitytemplates/                             | Get the list of templates                       |
+| GET/communitytemplates/**:?purpose**=purpose        | Get the specified templates on purpose          |
+| GET/communitytemplates/**:templatename**            | Get the specified template on template name     |
 
 
 ## 1. Get the list of templates
