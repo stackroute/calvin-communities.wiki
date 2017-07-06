@@ -142,9 +142,20 @@ Patch
     [
 	{
         
+      
+        "actions": {
+            "post": "false",
+            "likes": "false"
+        },
+        "toolId": "quora"
+		
+	},
+	{
+        
+       
         "actions": {
             "post": "true",
-            "likes": "false"
+            "likes": "true"
         },
         "toolId": "forum"
 		
