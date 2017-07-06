@@ -137,6 +137,20 @@ POST
 ## Method:
 Patch
 
+## Request Content
+
+    [
+	{
+        
+        "actions": {
+            "post": "true",
+            "likes": "false"
+        },
+        "toolId": "forum"
+		
+	}
+    ]
+
 ## URL Params
 
 ### Required:
