@@ -27,8 +27,9 @@
   #### Content : 
         {
         "domain"    : "ge",
-        "person"    : "harry@gmail.com",
+        "person"    : "harry@gmail.com"
         "createdon" : "2017-06-21T05:03:52.449Z",
+        "role"      : "moderator",
         "member"    : "sandy",
         "status"    : "accepted",
         "type"      : "invite",
@@ -55,6 +56,7 @@
         {
             "domain": "magggi",
             "person": ["harrypotter@gmail.com","hulk@gmail.com"],
+            "role"  : "moderator",
             "member": "sandy",
             "status": "invitesent",
             "type"  : "invite"
@@ -85,6 +87,7 @@
         {
          "status": "approved",
          "member": "sandy",
+         "role"  : "admin"
         } 
 
 ## Success Response:
