@@ -30,7 +30,7 @@
         "person"    : "harry@gmail.com"
         "createdon" : "2017-06-21T05:03:52.449Z",
         "role"      : "moderator",
-        "member"    : "sandy",
+        "invitedBy"    : "sandy",
         "status"    : "accepted",
         "type"      : "invite",
         "updatedon" : "2017-06-21T05:10:53.556Z"
@@ -54,10 +54,16 @@
 ## Data Params
   #### Content : 
         {
-            "domain": "magggi",
-            "person": ["harrypotter@gmail.com","hulk@gmail.com"],
-            "role"  : "moderator",
-            "member": "sandy",
+           
+            "personrole": [{
+                           "email": "person@email.com",
+                           "role": "moderator"
+                           },
+                           {
+                           "email": "man@email.com",
+                           "role": "admin"
+                            }],
+            "invitedBy": "sandy",
             "status": "invitesent",
             "type"  : "invite"
          }       
@@ -86,7 +92,7 @@
   #### Content : 
         {
          "status": "approved",
-         "member": "sandy",
+         "invitedBy": "sandy",
          "role"  : "admin"
         } 
 
