@@ -66,10 +66,10 @@
     }
 
 ## Error Response
-        Code : 404 NOT FOUND
+        Code :  400 Bad Request
         Content : { error: 'Unexpected error occurred, please try again...!' }
       OR
-        Code : 505 Internal Server error
+        Code :  400 Bad Request
         Content :{error:'Please enter a valid tool name'}
       OR
         Code : 505 Internal Server error
@@ -116,10 +116,10 @@
     }
 
 ## Error Response
-        Code : 404 NOT FOUND
+        Code :  400 Bad Request
         Content : { error: 'Unexpected error occurred, please try again...!' }
       OR
-        Code : 505 Internal Server error
+        Code :  400 Bad Request
         Content :{error:'Please enter a valid tool name'}
       OR
         Code : 505 Internal Server error
@@ -150,10 +150,10 @@
 ##### Content  : {message:'tool created'}
 
 ## Error Response
-        Code : 404 NOT FOUND
+        Code :  400 Bad Request
         Content : { error: 'Unexpected error occurred, please try again...!' }
       OR
-        Code : 505 Internal Server error
+        Code :  400 Bad Request
         Content :{error:'Tool exists!!'}
       OR
         Code : 505 Internal Server error
@@ -181,10 +181,10 @@
 ##### Content   : {message:'Tool modified'}
 
 ## Error Response
-        Code : 404 NOT FOUND
+        Code :  400 Bad Request
         Content : { error: 'Unexpected error occurred, please try again...!' }
       OR
-        Code : 505 Internal Server error
+        Code :  400 Bad Request
         Content :{error:'Please enter a valid domain and tool name'}
       OR
         Code : 505 Internal Server error
@@ -211,10 +211,10 @@
 ##### Content  : {message:'deleted'}
 
 ## Error Response
-        Code : 404 NOT FOUND
+        Code :  400 Bad Request
         Content : { error: 'Unexpected error occurred, please try again...!' }
       OR
-        Code : 505 Internal Server error
+        Code :  400 Bad Request
         Content :{error:'Please enter a valid tool name'}
       OR
         Code : 505 Internal Server error
@@ -240,10 +240,10 @@
 ##### Content  : {message:'action deleted'}
 
 ## Error Response
-        Code : 404 NOT FOUND
+        Code :  400 Bad Request
         Content : { error: 'Unexpected error occurred, please try again...!' }
       OR
-        Code : 505 Internal Server error
+        Code :  400 Bad Request
         Content :{error:'Please enter a valid tool name'}
       OR
         Code : 505 Internal Server error
