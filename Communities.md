@@ -5,7 +5,7 @@
 |:---------|---------------------------------------|-----------------------------------------:|
 | POST     | /communities/:domain                  | Add Details to create a new Community    |
 | GET      | /communities/:domain?counter          | Get Details of a particular Community    |
-| PATCH    | /communities/:domain                  | Update Details of a particular Community |
+| PATCH    | /communities/:domain/status/:Status   | Update Details of a particular Community |
 
 ##  1. Add Details to create a new Community
 
@@ -130,13 +130,13 @@
 ## 3. Update Details of a particular Community
 
 ### URI:
-    HTTP PATCH /communities/:domain
+    HTTP PATCH /communities/:domain/status/:Status
 
 ### URI Params:
-    Required: domain[text]
+    Required: domain[text] , Status: <enable/ disable>
 
 ### Data Params:
-    Required: None
+    Required: 
     body: 
     {
     "name": "Digital by wipro",
