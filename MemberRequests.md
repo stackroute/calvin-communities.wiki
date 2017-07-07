@@ -5,9 +5,9 @@
 |:------------------|:---------------------------------------------------|----------------------------------------------------------------------|
 |GET| /memberrequests/:domain                     | Get all invites and join requests of specified community          |
 |POST| /memberrequests/:domain/type/:type                     | Register invite or join request for a specified community                  |
-|PATCH| /memberrequests/requestapproved/:domain/person/:person            | Update the status,member and role when the type is request         |
-|PATCH| /memberrequests/inviteaccepted/:domain/person/:person           | Update the status when the type is invite                     |
-|DELETE| /memberrequests/rejected/:domain/person/:person             | Delete the person if he rejected the request or invite        |
+|PATCH| /memberrequests/request/:domain/person/:person            | Update the status,member and role when the type is request         |
+|PATCH| /memberrequests/invite/:domain/person/:person           | Update the status when the type is invite                     |
+|DELETE| /memberrequests/:domain/person/:person             | Delete the person if he rejected the request or invite        |
 
 
 ## 1.Get all invite or request lists of particular domain
@@ -92,7 +92,7 @@
 ## 3.Update the status,role and member when the type is request
 
 ## URI
-    HTTP PATCH /memberrequests/requestapproved/:domain/person/:person
+    HTTP PATCH /memberrequests/request/:domain/person/:person
 
 ## URI Params
   #### Required:
@@ -120,7 +120,7 @@
 ## 4. Update the status when the type is invite
 
 ## URI
-    HTTP PATCH /memberrequests/inviteaccepted/:domain/person/:person
+    HTTP PATCH /memberrequests/invite/:domain/person/:person
 
 ## URI Params
   #### Required:
@@ -146,7 +146,7 @@
 ## 5. Delete the person if he rejected the request or invite
 
 ## URI
-    HTTP DELETE /memberrequests/rejected/:domain/person/:person
+    HTTP DELETE /memberrequests/:domain/person/:person
 
 ## URI Params
   ## Required:
