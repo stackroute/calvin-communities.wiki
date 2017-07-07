@@ -5,9 +5,9 @@
 |:------------------|:---------------------------------------------------|----------------------------------------------------------------------|
 |GET| /memberrequests/:domain                     | Get all invites and join requests of specified community          |
 |POST| /memberrequests/:domain/type/:type                     | Register invite or join request for a specified community                  |
-|PATCH| /memberrequests/:domain/person/:person/requestapproved             | Update the status and memberand role when the type is request         |
-|PATCH| /memberrequests/:domain/person/:person/inviteaccepted            | Update the status when the type is invite                     |
-|DELETE| /memberrequests/:domain/person/:person/rejected             | Delete the person if he rejected the request or invite        |
+|PATCH| /memberrequests/requestapproved/:domain/person/:person            | Update the status,member and role when the type is request         |
+|PATCH| /memberrequests/inviteaccepted/:domain/person/:person           | Update the status when the type is invite                     |
+|DELETE| /memberrequests/rejected/:domain/person/:person             | Delete the person if he rejected the request or invite        |
 
 
 ## 1.Get all invite or request lists of particular domain
@@ -79,7 +79,7 @@
          }       
 
 ## Success Response:
-    Code    : 200
+    Code    : 201
     Content : { message : Inserted } 
  
 ## Error Response
@@ -92,7 +92,7 @@
 ## 3.Update the status,role and member when the type is request
 
 ## URI
-    HTTP PATCH /memberrequests/:domain/person/:person/requestapproved
+    HTTP PATCH /memberrequests/requestapproved/:domain/person/:person
 
 ## URI Params
   #### Required:
@@ -107,7 +107,7 @@
         } 
 
 ## Success Response:
-    Code    : 200
+    Code    : 201
     Content : {message : "Updated" }  
 
 ## Error Response
@@ -120,7 +120,7 @@
 ## 4. Update the status when the type is invite
 
 ## URI
-    HTTP PATCH /memberrequests/:domain/person/:person/inviteaccepted
+    HTTP PATCH /memberrequests/inviteaccepted/:domain/person/:person
 
 ## URI Params
   #### Required:
@@ -133,7 +133,7 @@
          } 
 
 ## Success Response:
-    Code : 200
+    Code : 201
     Content : {message : "Updated" }  
 
 ## Error Response
@@ -146,7 +146,7 @@
 ## 5. Delete the person if he rejected the request or invite
 
 ## URI
-    HTTP DELETE /memberrequests/:domain/person/:person/rejected
+    HTTP DELETE /memberrequests/rejected/:domain/person/:person
 
 ## URI Params
   ## Required:
