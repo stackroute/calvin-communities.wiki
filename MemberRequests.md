@@ -24,7 +24,8 @@
 
 ## Success Response:
   #### Code    : 200
-  #### Content :         {
+  #### Content :         
+        {
 	"domain": "art.wipro.blr",
 	"requests": [{
 		"domain": "ge",
