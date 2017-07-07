@@ -30,26 +30,27 @@ domainName:text
 ## Success Response:
 +     code:200
 +     content:   
-    [
-      {
-        "domain": "prakhar",
-        "role": "admin",
-        "actions": {
-          "post": "post",
-          "guest": "true"
-        },
-        "toolId": "git"
-      },
-      {
-        "domain": "prakhar",
-        "role": "moderator",
-        "actions": {
-          "post": "false",
-          "like": "true"
-        },
-        "toolId": "quora"
-      }
-    ]
+        [
+          {
+            "domain": "prakhar",
+            "role": "admin",
+            "actions": {
+              "post": "post",
+              "guest": "true"
+            },
+            "toolId": "git"
+          },
+          {
+            "domain": "prakhar",
+            "role": "moderator",
+            "actions": {
+              "post": "false",
+              "like": "true"
+            },
+            "toolId": "quora"
+          }
+        ]
+
 
 
 ## Error Response:
