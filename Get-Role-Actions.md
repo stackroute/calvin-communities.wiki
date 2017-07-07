@@ -2,10 +2,10 @@
 ----------------------------------------------------------------------------------------------------------------
 | API                                               | Desc                                            |
 |:--------------------------------------------------|:------------------------------------------------|
-| GET /communityroles/:domainName                   | GET Roles & Theirs Actions for specified domain |
-| GET /communityroles/:domainname?onlyroles=true    | GET List of Distinct Roles for specified domain |
-| POST /communityroles/:domainname                  | POST Add a new Role with Actions                |
-| PATCH /communityroles/:domainname/roles/:rolename | Update Role for change Actions                  |
+| GET /communityrole/:domainName                   | GET Roles & Theirs Actions for specified domain |
+| GET /communityrole/:domainname?onlyroles=true    | GET List of Distinct Roles for specified domain |
+| POST /communityrole/:domainname                  | POST Add a new Role with Actions                |
+| PATCH /communityrole/:domainname/roles/:rolename | Update Role for change Actions                  |
 ----------------------------------------------------------------------------------------------------------------
 ### API
 1. get role actions of a specified community
