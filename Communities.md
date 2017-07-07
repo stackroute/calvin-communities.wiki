@@ -1,11 +1,11 @@
 * APIs For Creation of new community, Getting Details for a particular Community, Updating Details of a particular Community
 
 ### APIs
-| API                                   | Request  | Desc                                     |
-|:--------------------------------------|----------|:-----------------------------------------|
-| /communities/:domain                  | POST     | Add Details to create a new Community    |
-| /communities/:domain?counter          | GET      | Get Details of a particular Community    |
-| /communities/:domain                  | PATCH    | Update Details of a particular Community |
+| Request  | API                                   | Desc                                     |
+|:---------|---------------------------------------|-----------------------------------------:|
+| POST     | /communities/:domain                  | Add Details to create a new Community    |
+| GET      | /communities/:domain?counter          | Get Details of a particular Community    |
+| PATCH    | /communities/:domain                  | Update Details of a particular Community |
 
 ##  1. Add Details to create a new Community
 
