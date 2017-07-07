@@ -3,8 +3,8 @@
 ### APIs
 |Method| API                                                | Desc                                                         
 |:------------------|:---------------------------------------------------|----------------------------------------------------------------------|
-|GET| /memberrequests/:domain                     | Get all invite or request lists of particular domain          |
-|POST| /memberrequests/:domain                     | Add the data when requests or invite occurred                 |
+|GET| /memberrequests/:domain                     | Get all invites and join requests of specified community          |
+|POST| /memberrequests/:domain                     | Register invite or join request for a specified community                  |
 |PATCH| /memberrequests/:domain/person/:person             | Update the status and member when the type is request         |
 |PATCH| /memberrequests/:domain/person/:person             | Update the status when the type is invite                     |
 |DELETE| /memberrequests/:domain/person/:person             | Delete the person if he rejected the request or invite        |
