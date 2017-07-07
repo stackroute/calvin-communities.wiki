@@ -1,9 +1,9 @@
 
 ## API's
 
-| API                                              | Desc                                     |
-|:-------------------------------------------------|:-----------------------------------------|
-| GET /membership/**:username**                    | Get all communities for a specified member |
+|Method    | API                                              | Desc                                       |
+|:---------|:-------------------------------------------------|:-------------------------------------------|
+|GET       | /membership/**:username**                        | Get all communities for a specified member |
 
 ## 1.Get all communities for a specified member
 
