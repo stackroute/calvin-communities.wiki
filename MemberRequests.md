@@ -4,10 +4,10 @@
 |Method| API                                                | Desc                                                         
 |:------------------|:---------------------------------------------------|----------------------------------------------------------------------|
 |GET| /memberrequests/:domain                     | Get all invites and join requests of specified community          |
-|POST| /memberrequests/:domain                     | Register invite or join request for a specified community                  |
-|PATCH| /memberrequests/:domain/person/:person             | Update the status and member when the type is request         |
-|PATCH| /memberrequests/:domain/person/:person             | Update the status when the type is invite                     |
-|DELETE| /memberrequests/:domain/person/:person             | Delete the person if he rejected the request or invite        |
+|POST| /memberrequests/:domain/type/:type                     | Register invite or join request for a specified community                  |
+|PATCH| /memberrequests/:domain/person/:person/requestapproved             | Update the status and memberand role when the type is request         |
+|PATCH| /memberrequests/:domain/person/:person/inviteaccepted            | Update the status when the type is invite                     |
+|DELETE| /memberrequests/:domain/person/:person/rejected             | Delete the person if he rejected the request or invite        |
 
 
 ## 1.Get all invite or request lists of particular domain
@@ -50,7 +50,7 @@
 
 ## Error Response
     Code    : 404 NOT FOUND
-    Content : {error: 'please enter valid name!!'}
+    Content : {error: 'please enter valid domain name!!'}
       OR
     Code    : 505 Internal Server error
     Content : {error: 'Unexpected error occurred, please try again...!' } 
@@ -58,16 +58,16 @@
 ## 2.Add the data when requests or invite occured
 
 ## URI
-    HTTP POST /memberrequests/:domain
+    HTTP POST /memberrequests/:domain/type/:type
 
 ## URI Params
-    /:domain
+    /:domain/type/:type
 
 ## Data Params
   #### Content : 
         {
            
-            "personrole": [{
+            "invitee": [{
                            "email": "person@email.com",
                            "role": "moderator"
                            },
@@ -75,9 +75,7 @@
                            "email": "man@email.com",
                            "role": "admin"
                             }],
-            "invitedBy": "sandy",
-            "status": "invitesent",
-            "type"  : "invite"
+            "invitedby": "sandy",
          }       
 
 ## Success Response:
@@ -85,16 +83,16 @@
     Content : { message : Inserted } 
  
 ## Error Response
-    Code    : 404 NOT FOUND
+    Code    : 400
     Content : {error: 'Please enter valid values!!'}
       OR
     Code    : 505 Internal Server error
     Content : {error: 'Unexpected error occurred, please try again...!' } 
 
-## 3.Update the status and member when the type is request
+## 3.Update the status,role and member when the type is request
 
 ## URI
-    HTTP PATCH /memberrequests/:domain/person/:person
+    HTTP PATCH /memberrequests/:domain/person/:person/requestapproved
 
 ## URI Params
   #### Required:
@@ -104,7 +102,7 @@
   #### Content : 
         {
          "status": "approved",
-         "invitedBy": "sandy",
+         "invitedby": "sandy",
          "role"  : "admin"
         } 
 
@@ -113,7 +111,7 @@
     Content : {message : "Updated" }  
 
 ## Error Response
-    Code    : 404 NOT Modified
+    Code    : 400
     Content : {error: 'Not updated due to invalid values'}
       OR
     Code    : 505 Internal Server error
@@ -122,7 +120,7 @@
 ## 4. Update the status when the type is invite
 
 ## URI
-    HTTP PATCH /memberrequests/:domain/person/:person
+    HTTP PATCH /memberrequests/:domain/person/:person/inviteaccepted
 
 ## URI Params
   #### Required:
@@ -139,7 +137,7 @@
     Content : {message : "Updated" }  
 
 ## Error Response
-    Code : 404 NOT Modified
+    Code : 400
     Content : {error: 'Not updated due to invalid values'}
       OR
     Code : 505 Internal Server error
@@ -148,7 +146,7 @@
 ## 5. Delete the person if he rejected the request or invite
 
 ## URI
-    HTTP DELETE /memberrequests/:domain/person/:person
+    HTTP DELETE /memberrequests/:domain/person/:person/rejected
 
 ## URI Params
   ## Required:
