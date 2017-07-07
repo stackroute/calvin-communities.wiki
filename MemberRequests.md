@@ -24,29 +24,28 @@
 
 ## Success Response:
   #### Code    : 200
-  #### Content : 
-`{`
-	`"domain": "art.wipro.blr",`
-	`"requests": [{`
-		`"domain": "ge",`
-		`"person": "harry@gmail.com",`
-		`"createdon": "2017-06-21T05:03:52.449Z",`
-		`"role": "moderator",`
-		`"invitedBy": "sandy",`
-		`"status": "accepted",`
-		`"type": "invite",`
-		`"updatedon": "2017-06-21T05:10:53.556Z"`
-	`}, {`
-		`"domain": "ge",`
-		`"person": "jhon@gmail.com",`
-		`"createdon": "2017-06-21T05:03:52.449Z",`
-		`"role": "moderator",`
-		`"invitedBy": "sandy",`
-		`"status": "accepted",`
-		`"type": "invite",`
-		`"updatedon": "2017-06-21T05:10:53.556Z"`
-	`}]`
-`}`
+  #### Content :         {
+	"domain": "art.wipro.blr",
+	"requests": [{
+		"domain": "ge",
+		"person": "harry@gmail.com",
+		"createdon": "2017-06-21T05:03:52.449Z",
+		"role": "moderator",
+		"invitedBy": "sandy",
+		"status": "accepted",
+		"type": "invite",
+		"updatedon": "2017-06-21T05:10:53.556Z"
+	}, {
+		"domain": "ge",
+		"person": "jhon@gmail.com",
+		"createdon": "2017-06-21T05:03:52.449Z",
+		"role": "moderator",
+		"invitedBy": "sandy",
+		"status": "accepted",
+		"type": "invite",
+		"updatedon": "2017-06-21T05:10:53.556Z"
+	}]
+      }
 
 ## Error Response
     Code    : 404 NOT FOUND
