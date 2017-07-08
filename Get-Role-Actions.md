@@ -88,7 +88,7 @@ domainName:text
 
 ## Error Response:
 +     code:500
-+     content:please enter an existing domain
++     content:{"error": "Unexpected error occurred, please try again...!"}
 
 # POST domain,role,actions and toolid
 
