@@ -126,11 +126,8 @@ POST
 +      content:Added
 
 ## Error Response:
-+ code:400
-+ content:
-    {
-         "error": "entry already exists"
-    }
++     code:400
++     content:{"error": "entry already exists"}
 
 
 
@@ -181,6 +178,5 @@ role:text
 
 ## Error Response:
 +     code:400
-+     content:
-              {"error": "Error in operation, please try later..!"}
++     content:{"error": "Error in operation, please try later..!"}
 
