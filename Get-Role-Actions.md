@@ -30,31 +30,33 @@ domainName:text
 ## Success Response:
 +     code:200
 +     content:   
-        [
-          {
-            "domain": "prakhar",
-            "role": "admin",
-            "actions": {
-              "post": "post",
-              "guest": "true"
-            },
-            "toolId": "git"
-          },
-          {
-            "domain": "prakhar",
-            "role": "moderator",
-            "actions": {
-              "post": "false",
-              "like": "true"
-            },
-            "toolId": "quora"
-          }
-        ]
-
+            {
+              "domain": "Engineer",
+              "roleactions": [
+                {
+                  "role": "admin",
+                  "toolid": "forum",
+                  "action": "edit",
+                  "grant": "self"
+                },
+                {
+                  "role": "admin",
+                  "toolid": "forum",
+                  "action": "likes",
+                  "grant": "true"
+                },
+                {
+                  "role": "admin",
+                  "toolid": "quora",
+                  "action": "post",
+                  "grant": "true"
+                }
+              ]
+            }
 
 
 ## Error Response:
-+ code:500
++ code:400
 + content:please enter an existing domain
 
 
@@ -125,8 +127,11 @@ POST
 +      content:Added
 
 ## Error Response:
-+ code:500
-+ content:error: 'Unexpected error occurred, please try again...!' 
++ code:400
++ content:
+    {
+         "error": "entry already exists"
+    }
 
 
 
@@ -176,6 +181,7 @@ role:text
 +     content:Updated
 
 ## Error Response:
-+     code:500
-+     content:{ error: 'Unexpected error occurred, please try again...!' }
++     code:400
++     content:
+              {"error": "Error in operation, please try later..!"}
 
