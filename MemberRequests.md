@@ -101,7 +101,6 @@
 ## Data Params
   #### Content : 
         {
-         "status": "approved",
          "invitedby": "sandy",
          "role"  : "admin"
         } 
@@ -127,10 +126,7 @@
       domain[text]/person/:person[text]
 
 ## Data Params
-  #### Content : 
-         {
-          "status": "accepted",
-         } 
+      None
 
 ## Success Response:
     Code : 201
