@@ -30,17 +30,19 @@ Gives details
   ##### Code : 200
 
    #### Content : 
-               [
-                {
-                  "username" : "Aravindh",
-                  "role"     : "Admin"
-                },
-                {
-                  "username" : "Ashok",
-                   "role"     : "Moderator"
-                 }
-               ]
-
+               {
+                        "domain" : "wipro.chnn",
+                 "MemberDetails" : [
+                                     {
+                                       "username" : "Keerthi",
+                                           "role" : "full-stack-developer"
+                                      },
+                                      {
+                                        "username" : "Aravindh",
+                                            "role" : "digital-developer"
+                                       }
+                                   ]
+               }
 
 ## Error Response
 
