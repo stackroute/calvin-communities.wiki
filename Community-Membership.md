@@ -4,12 +4,12 @@ Gives details
 
 ## API's
 
-| API                                              | Desc                                     |
-|:-------------------------------------------------|:-----------------------------------------|
-| GET /communitymembership/**:domain**/members         | Get all members in a specified community |
-| POST /communitymembership/**:domain**/members         | Add members into a community             |
-| PATCH /communitymembership/**:domain**/members         | Modify role of a members in a community  |
-| DELETE /communitymembership/**:domain**/members         | Remove members from a community          |
+|Method          | API                                              | Desc                                     |
+|----------------|:-------------------------------------------------|:-----------------------------------------|
+|GET             | /communitymembership/**:domain**/members         | Get all members in a specified community |
+| POST           | /communitymembership/**:domain**/members         | Add members into a community             |
+| PATCH          | /communitymembership/**:domain**/members         | Modify role of a members in a community  |
+| DELETE         | /communitymembership/**:domain**/members         | Remove members from a community          |
 
 ## 1. Get member of a specified community
 
@@ -24,9 +24,7 @@ Gives details
     domain[text] 
 
 ## Data Params
-
-    
-
+     No Input Data
 ## Success Response
 
   ##### Code : 200
@@ -46,7 +44,7 @@ Gives details
 
 ## Error Response
 
-    Code      :  404 NOT FOUND
+    Code      :  400 Bad Request
     Content   :  {'error : Error in operation'}             
       or
     Code      :  505 Internal server error
@@ -77,12 +75,14 @@ Gives details
                    "role"     : "Moderator"
                  }
                ]
+## Success Response
 
+  ##### Code : 200
    Content: {message : Member Added}
 
 ## Error Response
 
-    Code      :  404 NOT FOUND
+    Code      :  400 NOT FOUND
     Content   :  {'error : Error in operation'}             
       or
     Code      :  505 Internal server error
@@ -114,12 +114,12 @@ Gives details
                    "role"     : "Moderator"
                  }
                ]
-
+## Success Response
    Code    : 200
    Content: {message : Modified}
 ## Error Response
 
-    Code      :  404 NOT FOUND
+    Code      :  400 BAD REQUEST
     Content   :  {'error : Error in operation'}             
       or
     Code      :  505 Internal server error
@@ -143,19 +143,17 @@ Gives details
                [
                 {
                   "username" : "Aravindh",
-                  "role"     : "Admin"
                 },
                 {
                   "username" : "Ashok",
-                   "role"     : "Moderator"
                  }
                ]
-
+## Success Response
    Code    : 200
    Content: {message : Memeber deleted}
 ## Error Response
 
-    Code      :  404 NOT FOUND
+    Code      :  400 BAD REQUEST
     Content   :  {'error : Error in operation'}             
       or
     Code      :  505 Internal server error
