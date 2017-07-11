@@ -45,10 +45,19 @@ Gives details
 ## Error Response
 
     Code      :  400 Bad Request
-    Content   :  {'error : Error in operation'}             
+
+    Content   :  { error: 'please enter a valid domain' }  
+
       or
+
+    Code      :  404 NOT FOUND
+    Content   :  { error: 'Resource not found' } 
+           
+      or
+
     Code      :  505 Internal server error
-    Content   :  {'error : Unexpected error occured, please try again......!'}
+
+    Content   :  { error: 'Unexpected error occurred, please try again...! ' }
 
 # 2 . Add members into community 
 
@@ -77,16 +86,44 @@ Gives details
                ]
 ## Success Response
 
-  ##### Code : 200
-   Content: {message : Member Added}
+    Code : 200
+
+    Content: { message: 'Member added' }
 
 ## Error Response
 
-    Code      :  400 NOT FOUND
-    Content   :  {'error : Error in operation'}             
+    Code      :  400 BAD REQUEST
+
+    Content   :  { error: 'Body data cannot be empty' } 
+            
       or
+
+    Code      :  400 BAD REQUEST
+
+    Content   :  { error: 'Value of username and role cannot be empty' } 
+            
+      or
+
+    Code      :  400 BAD REQUEST
+
+    Content   :  { error: 'Specified role is not available for this community' } 
+            
+      or
+
+    Code      :  400 BAD REQUEST
+
+    Content   :  { error: 'Member detail already exist' }  
+           
+      or
+
+    Code      :  404 NOT FOUND
+    Content   :  { error: 'Resource not found' }   
+          
+      or
+
     Code      :  505 Internal server error
-    Content   :  {'error : Unexpected error occured, please try again......!'}
+
+    Content   :  { error: 'Unexpected error occurred, please try again...! ' }
 
 
 # 3. Modify member role in specified community
@@ -115,15 +152,44 @@ Gives details
                  }
                ]
 ## Success Response
-   Code    : 200
-   Content: {message : Modified}
+    Code    : 200
+
+    Content : { message: 'Role modified' }
+
 ## Error Response
 
     Code      :  400 BAD REQUEST
-    Content   :  {'error : Error in operation'}             
+
+    Content   :  { error: 'Body data cannot be empty' } 
+            
       or
+
+    Code      :  400 BAD REQUEST
+
+    Content   :  { error: 'Value of username and role cannot be empty' } 
+            
+      or
+
+    Code      :  400 BAD REQUEST
+
+    Content   :  { error: 'Specified role is not available for this community' } 
+            
+      or
+
+    Code      :  400 BAD REQUEST
+
+    Content   :  { error: 'Member details not available' }  
+           
+      or
+
+    Code      :  404 NOT FOUND
+
+    Content   :  { error: 'Resource not found' }   
+          
+      or
+
     Code      :  505 Internal server error
-    Content   :  {'error : Unexpected error occured, please try again......!'}
+    Content   :  { error: 'Unexpected error occurred, please try again...! ' }
 
 
 # 4. Remove member from  a specified community
@@ -142,20 +208,44 @@ Gives details
  ### Content : 
                [
                 {
-                  "username" : "Aravindh",
+                  "username" : "Aravindh"
                 },
                 {
-                  "username" : "Ashok",
+                  "username" : "Ashok"
                  }
                ]
+
 ## Success Response
    Code    : 200
-   Content: {message : Memeber deleted}
+
+   Content: { message: 'Member deleted' }
+
+
 ## Error Response
 
     Code      :  400 BAD REQUEST
-    Content   :  {'error : Error in operation'}             
-      or
-    Code      :  505 Internal server error
-    Content   :  {'error : Unexpected error occured, please try again......!'}
 
+    Content   :  { error: 'Body data cannot be empty' } 
+            
+      or
+
+    Code      :  400 BAD REQUEST
+
+    Content   :  { error: 'Value of username cannot be empty' } 
+            
+      or
+
+    Code      :  400 BAD REQUEST
+
+    Content   :  { error: 'Member details not available' } 
+           
+      or
+
+    Code      :  404 NOT FOUND
+
+    Content   :  { error: 'Resource not found' }   
+          
+      or
+
+    Code      :  505 Internal server error
+    Content   :  { error: 'Unexpected error occurred, please try again...! ' }
