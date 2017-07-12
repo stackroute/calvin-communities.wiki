@@ -24,9 +24,9 @@ Welcome to the calvin-communities wiki!
 | POST   | /communityroles/:domainname                            | POST Add a new Role with Actions                                       |
 | PATCH  | /communityroles/:domainname/roles/:rolename            | Update Role for change Actions                                         |
 | GET    | /memberrequests/:domain                                | Get all invite or request lists of particular domain                   |
-| POST   | /memberrequests/:domain                                | Add the data when requests or invite occurred                          |
-| PATCH  | /memberrequests/:domain/person/:person                 | Update the status and member when the type is request                  |
-| PATCH  | /memberrequests/:domain/person/:person                 | Update the status when the type is invite                              |
+| POST   | /memberrequests/:domain/type/:type                                | Register invite or join request for specified community                         |
+| PATCH  | /memberrequests/request/:domain/person/:person                 | Update the status and member  and role when the type is request                  |
+| PATCH  | /memberrequests/invite/:domain/person/:person                 | Update the status when the type is invite                              |
 | DELETE | /memberrequests/:domain/person/:person                 | Delete the person if he rejected the request or invite                 |
 | GET    | /membership/:username                                  | Get all communities for a specified member                             |
 | GET    | /tools/:toolid/                                        | GET all communities for a given tool                                   |
