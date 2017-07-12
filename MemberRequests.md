@@ -85,6 +85,12 @@
 ## Error Response
     Code    : 400
     Content : {error: 'Please enter valid values!!'}
+    Content : {error: 'Please enter valid type values!!'}
+    Content : {error: 'Please select role when inviting!!'}
+    Content : {error: 'Please enter email id when inviting!!'}
+    Content : {error: 'Please enter the name who is inviting!!'}
+    Content : {error: 'Given role is not applicable for particular community!!}
+    Content : {error: 'Member is already in community!!'}
       OR
     Code    : 505 Internal Server error
     Content : {error: 'Unexpected error occurred, please try again...!' } 
