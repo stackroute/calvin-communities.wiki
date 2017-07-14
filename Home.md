@@ -11,6 +11,7 @@ Welcome to the calvin-communities wiki!
 | PATCH  | /communitymembership/:domain/members                   | Modify role of a members in a community                                |
 | DELETE | /communitymembership/:domain/members                   | Remove members from a community                                        |
 | GET    | /communitytemplates/                                   | Get the list of templates                                              |
+| GET    | /communitytemplates/allpurposes                        | Get the list of purposes                        |
 | GET    | /communitytemplates?purpose=purpose                    | Get the specified templates on purpose                                 |
 | GET    | /communitytemplates/:templatename                      | Get the specified template on template name                            |
 | GET    | /communitytools/:domainname/tools                      | GET all tools and their actions and activity events for a given domain |
