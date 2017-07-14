@@ -3,8 +3,10 @@
 | Method | API                                              | Desc                                            |
 |:-------|:-------------------------------------------------|:------------------------------------------------|
  GET     | /communitytemplates/                             | Get the list of templates                       |
+ GET     | /communitytemplates/allpurposes                  | Get the list of purposes                        |
  GET     | /communitytemplates/**:?purpose**=purpose        | Get the specified templates on purpose          |
  GET     | /communitytemplates/**:templatename**            | Get the specified template on template name     |
+
 
 
 ## 1. Get the list of templates
@@ -198,7 +200,42 @@
      content:{error: "Unauthorised internal error occurred..."}
 
 
-## 2. Get the specified templates based on purpose
+## 2. Get the list of purposes
+
+### URI
+
+    HTTP GET /communitytemplates/allpurposes
+
+### URL param
+
+    Required : None
+
+### Data param
+
+     Required : None
+
+### Success Response:
+
+     code : 200
+     content :  [
+    "Medical",
+    "Technical",
+    "Teaching",
+    "Arts"
+     ]
+
+### Error Response:
+
+     code:404
+     content:{error: "purposes not found"}
+
+      OR
+     
+     code:500
+     content:{error: "Unauthorised internal error occurred..."}
+
+
+## 3. Get the specified templates based on purpose
 
 ### URI
 
@@ -310,7 +347,7 @@
      content:{error: "Bad request"}
 
 
-## 3. Get the specified templates based on template name
+## 4. Get the specified templates based on template name
 
 
 ### URI
