@@ -4,7 +4,7 @@
 |:-------|:-------------------------------------------------|:------------------------------------------------|
  GET     | /communitytemplates/                             | Get the list of templates                       |
  GET     | /communitytemplates/allpurposes                  | Get the list of purposes                        |
- GET     | /communitytemplates/**:?purpose**=purpose        | Get the specified templates on purpose          |
+ GET     | /communitytemplates**?purpose**=purpose          | Get the specified templates on purpose          |
  GET     | /communitytemplates/**:templatename**            | Get the specified template on template name     |
 
 
