@@ -56,44 +56,24 @@
 ##### Content :[
     {
         "toolid": "sermo",
-        "avatar": null,
+        "avatar": "abcde.jpg",
         "domains": [
-            "balaji",
-            "booboo",
-            "gayu",
-            "saandy",
-            "sandhiya",
-            "sandhya",
-            "sandy",
-            "swetha"
+            "engineer.blr",
+            "stackroute.blr"
         ],
-        "toolname": null
+        "toolname": "quoratool"
     },
     {
         "toolid": "forum",
-        "avatar": null,
+        "avatar": "abcde.jpg",
         "domains": [
-            "balaji",
-            "booboo",
-            "gayu",
-            "sandhya",
-            "swetha"
+            "engineer.blr",
+            "stackroute.blr"
         ],
         "toolname": null
     },
-    {
-        "toolid": "quora",
-        "avatar": null,
-        "domains": [
-            "balaji",
-            "booboo",
-            "gayu",
-            "sandhya",
-            "swetha"
-        ],
-        "toolname": null
-    }
-  ]
+    
+    ]
         
  
 
