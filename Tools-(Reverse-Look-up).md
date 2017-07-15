@@ -40,7 +40,7 @@
         Code : 505 Internal Server error
         Content :{error:'Please enter a valid tool name'}
      
-## 1.GET all communities for a given tools
+## 2.GET all communities for a given tools
 ## URI
     HTTP GET /api/v1/tools/
 
