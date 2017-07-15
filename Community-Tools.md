@@ -140,7 +140,10 @@
         {
     "toolId": "sermo",
     "actions": ["postmesage", "read", "Likemessage", "edit", "share"],
-    "activityEvents": ["newannouncement", "like", "remove"]
+    "activityEvents": ["newannouncement", "like", "remove"],
+    "toolname" : "sermotool",
+    "avatar" : "abc.jpg",
+    "purpose" : "this tool is for techinc
      }
      ]
 
