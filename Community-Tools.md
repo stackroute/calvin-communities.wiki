@@ -47,7 +47,10 @@
                 "remove"
             ],
             "createdon": "2017-06-20T17:54:16.812Z",
-            "updatedon": "2017-06-20T17:54:34.257Z"
+            "updatedon": "2017-06-20T17:54:34.257Z",
+            "toolname": "sermotool",
+            "purpose": "this tool is for techincal",
+            "avatar": "abc.jpg"
         },
         {
             "toolid": "quora",
@@ -60,7 +63,10 @@
                 "remove"
             ],
             "createdon": "2017-06-20T17:54:16.812Z",
-            "updatedon": "2017-06-20T17:54:16.812Z"
+            "updatedon": "2017-06-20T17:54:16.812Z",
+            "toolname": "sermotool",
+            "purpose": "this tool is for techincal",
+            "avatar": "abc.jpg"
         }
     ]
     }
