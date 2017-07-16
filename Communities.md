@@ -21,6 +21,7 @@
         "description": "this is the first community",
         "name": "Digital by wipro",
         "owner": "prakhar@stackroute.in",
+        "avatar": "/abcdefghi.jpg",
         "purpose": "medical",
         "tags": [
             "first",
