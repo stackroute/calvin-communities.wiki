@@ -64,23 +64,23 @@
     ------------
     code: 400
     error:
-    Please pass some data to process
-    OR
-    Domain Name has to be at least 5 characters long and consist of Alphanumeric Values and a (.)
-    OR
-    At least one Tag is required to be passed
-    OR
-    A Name needs to be passed
-    OR
-    An Owner value needs to be passed
-    OR
-    A Template Value needs to be passed
-    OR
-    A Community has to have a purpose
-    OR
-    An Avatar needs to be added
-    OR
-    Visibility can be from given values only, either 'Public', 'Private' or 'Moderated'
+         Please pass some data to process
+         OR
+         Domain Name has to be at least 5 characters long and consist of Alphanumeric Values and a (.)
+         OR
+         At least one Tag is required to be passed
+         OR
+         A Name needs to be passed
+         OR
+         An Owner value needs to be passed
+         OR
+         A Template Value needs to be passed
+         OR
+         A Community has to have a purpose
+         OR
+         An Avatar needs to be added
+         OR
+         Visibility can be from given values only, either 'Public', 'Private' or 'Moderated'
 
 ## 2. Get Details of a particular Community
 
@@ -199,3 +199,15 @@
     code: 500
     error:
     'Error in operation, try again later'
+    OR
+    code: 400
+        error: 
+            'Please pass some data to process'
+            OR
+            'At least one Tag is required to to be passed'
+            OR
+            'A Name needs to be passed'
+            OR
+            'An Updater's data is required to be sent'
+            OR 
+            'Wrong Data Inputs'        
