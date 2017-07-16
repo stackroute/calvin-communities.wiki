@@ -5,7 +5,7 @@
 |:---------|---------------------------------------|-----------------------------------------:|
 | POST     | /communities/:domain                  | Add Details to create a new Community    |
 | GET      | /communities/:domain?counter          | Get Details of a particular Community    |
-| PATCH    | /communities/:domain/status/:Status   | Update Details of a particular Community |
+| PATCH    | /communities/:domain/                 | Update Details of a particular Community |
 
 ##  1. Add Details to create a new Community
 
@@ -13,20 +13,20 @@
     HTTP POST /communities/:domain
 
 ### URI Params:
-    Required: None 
+    Required: :domain <ex: illuminati> 
 
 ### Data Params:
     Required:
     body: {
-        "description": "this is the second community",
+        "description": "this is the first community",
         "name": "Digital by wipro",
-        "owner": "prakhar",
+        "owner": "prakhar@stackroute.in",
         "purpose": "medical",
         "tags": [
             "first",
             "second"
         ],
-        "template": "surgeon",
+        "template": "Surgeon",
         "visibility": "Public"
     }
 
@@ -36,20 +36,19 @@
     {
         "domain": "illuminati",
         "avatar": "/abcdefghi.jpg",
-        "createdby": "prakhar",
+        "createdby": "prakhar@stackroute.in",
         "createdon": "2017-06-22T03:32:11.413Z",
-        "description": "this is the second community",
+        "description": "this is the first community",
         "name": "Digital by wipro",
-        "owner": "prakhar",
+        "owner": "prakhar@stackroute.in",
         "purpose": "medical",
-        "roles": ["Admin", "moderator"],
         "tags": [
             "first",
             "second"
         ],
         "status": "Active",
-        "template": "surgeon",
-        "updatedby": "prakhar",
+        "template": "Surgeon",
+        "updatedby": "prakhar@stackroute.in",
         "updatedon": "2017-06-22T03:32:11.413Z",
         "visibility": "Public"
     }
@@ -58,7 +57,29 @@
 ### Error Response:
     code: 500
     error: 
+    'Internal Server Error' 
+    OR
     'Error in operation, try again later'
+    ------------
+    code: 400
+    error:
+    Please pass some data to process
+    OR
+    Domain Name has to be at least 5 characters long and consist of Alphanumeric Values and a (.)
+    OR
+    At least one Tag is required to be passed
+    OR
+    A Name needs to be passed
+    OR
+    An Owner value needs to be passed
+    OR
+    A Template Value needs to be passed
+    OR
+    A Community has to have a purpose
+    OR
+    An Avatar needs to be added
+    OR
+    Visibility can be from given values only, either 'Public', 'Private' or 'Moderated'
 
 ## 2. Get Details of a particular Community
 
@@ -73,26 +94,26 @@
 
 ### Success Response:
     code: 200
-    content: this domain is available for registration
+    content: [] <when domain is not registered>
         OR
+    <when domain is registred with calvin-communities>
     content: when counter = true
     {
         "domain": "illuminati",
         "avatar": "/abcdefghi.jpg",
-        "createdby": "prakhar",
+        "createdby": "prakhar@stackroute.in",
         "createdon": "2017-06-22T03:32:11.413Z",
-        "description": "this is the second community",
+        "description": "this is the first community",
         "name": "Digital by wipro",
-        "owner": "prakhar",
+        "owner": "prakhar@stackroute.in",
         "purpose": "medical",
-        "roles": ["Admin", "moderator"],
         "tags": [
             "first",
             "second"
         ],
         "status": "Active",
-        "template": "surgeon",
-        "updatedby": "prakhar",
+        "template": "Surgeon",
+        "updatedby": "prakhar@stackroute.in",
         "updatedon": "2017-06-22T03:32:11.413Z",
         "visibility": "Public"
         "invitations": "5",
@@ -104,20 +125,19 @@
     {
         "domain": "illuminati",
         "avatar": "/abcdefghi.jpg",
-        "createdby": "prakhar",
+        "createdby": "prakhar@stackroute.in",
         "createdon": "2017-06-22T03:32:11.413Z",
-        "description": "this is the second community",
+        "description": "this is the first community",
         "name": "Digital by wipro",
-        "owner": "prakhar",
+        "owner": "prakhar@stackroute.in",
         "purpose": "medical",
-        "roles": ["Admin", "moderator"],
         "tags": [
             "first",
             "second"
         ],
         "status": "Active",
-        "template": "surgeon",
-        "updatedby": "prakhar",
+        "template": "Surgeon",
+        "updatedby": "prakhar@stackroute.in",
         "updatedon": "2017-06-22T03:32:11.413Z",
         "visibility": "Public"
      }
@@ -130,10 +150,10 @@
 ## 3. Update Details of a particular Community
 
 ### URI:
-    HTTP PATCH /communities/:domain/status/:Status
+    HTTP PATCH /communities/:domain
 
 ### URI Params:
-    Required: domain[text] , Status: <enable/ disable>
+    Required: domain[text] 
 
 ### Data Params:
     Required: 
@@ -141,14 +161,13 @@
     {
     "name": "Digital by wipro",
     "avatar": "/abcdefghi.jpg",
-    "description": "this is the second community",
+    "description": "this is the first community",
     "visibility": "Public",
     "tags": [ 
         "first",
         "second"
       ],
-    "updatedby": "prakhar",
-    "status": "Active"
+    "updatedby": "prakhar@stackroute.in"
     }
 
 ### Success Response:
@@ -157,20 +176,19 @@
     {
         "domain": "illuminati",
         "avatar": "/abcdefghi.jpg",
-        "createdby": "prakhar",
+        "createdby": "prakhar@stackroute.in",
         "createdon": "2017-06-22T03:32:11.413Z",
         "description": "this is the second community",
         "name": "Digital by wipro",
-        "owner": "prakhar",
+        "owner": "prakhar@stackroute.in",
         "purpose": "medical",
-        "roles": ["Admin", "moderator"],
         "tags": [
             "first",
             "second"
         ],
         "status": "Active",
-        "template": "surgeon",
-        "updatedby": "prakhar",
+        "template": "Surgeon",
+        "updatedby": "prakhar@stackroute.in",
         "updatedon": "2017-06-22T03:32:11.413Z",
         "visibility": "Public"
     }
