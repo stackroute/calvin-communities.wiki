@@ -208,6 +208,4 @@
             OR
             'A Name needs to be passed'
             OR
-            'An Updater's data is required to be sent'
-            OR 
-            'Wrong Data Inputs'        
+            'An Updater's data is required to be sent'        
