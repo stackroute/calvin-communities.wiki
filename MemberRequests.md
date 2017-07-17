@@ -63,6 +63,8 @@
 ## URI Params
     /:domain/type/:type
 
+    Valid types are 'invite', 'request'
+
 ## Data Params
   #### Content : 
         {
