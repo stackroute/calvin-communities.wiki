@@ -5,7 +5,7 @@
 | METHOD | API                                              | Desc                                     |
 |:--------------------------------------------|:--------------------------------------------|:-----------------------------------------------------------------------|
 | GET | /communitytools/**:domainname**/tools    |GET all tools and their actions and activity events for a given domain |
-| GET | /communitytools/**:domainname**/tools/**:toolid**    | GET all actions and activity events for a given tool of a domain|                       
+| GET | /communitytools/**:domainname**/tools/**:toolid**    | GET all activity events for a given tool of a domain|                       
 | POST | /communitytools/**:domainname**/tools   | POST tools, actions and activity events for a particular domain|
 | PATCH |/communitytools/**:domainname**/tools/**:toolid**   | ADD actions for a given tool of a domain|                                                               
 | DELETE |/communitytools/**:domainname**/tools/**:toolid**    | DELETE a tool from a domain   |   
@@ -81,7 +81,7 @@
         Code : 505 Internal Server error
         Content :{error: 'Internal Error occured'}
 
-## 2.GET all actions and activity events for a given tool of a domain
+## 2.GET all activity events for a given tool of a domain
 ## URI
     HTTP GET /api/v1/communitytools/:domainname/tools/:toolid
 
@@ -104,14 +104,7 @@
     "toolid": "forum",
     "data": [
         {
-            "actions": [
-                "edit",
-                "likemessage",
-                "postmesage",
-                "read",
-                "share"
-            ],
-            "activityevents": [
+               "activityevents": [
                 "like",
                 "newannouncement",
                 "remove"
