@@ -103,7 +103,13 @@
     "domain": "writer.community",
     "toolid": "forum",
     "data": [
-        {
+        {     "actions": [
+                "edit",
+                "likemessage",
+                "postmesage",
+                "read",
+                "share"
+            ],
                "activityevents": [
                 "like",
                 "newannouncement",
