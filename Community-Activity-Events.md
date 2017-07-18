@@ -1,5 +1,5 @@
 # Community Activity Events
-Community publishes activities for each activity in the tools integrated with the Community
+Community publishes these activities for each corresponding activity in the tools integrated with the Community
 
 These activity events follow W3C Activity Streams standard
 Please refer below links for standards 
