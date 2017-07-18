@@ -134,7 +134,7 @@
     "actions": ["postmesage", "read", "Likemessage", "edit", "share"],
     "toolname" : "sermotool",
     "avatar" : "abc.jpg",
-    "purpose" : "this tool is for the purpose technical
+    "purpose" : "this tool is for the purpose technical"
      }
      ]
 
