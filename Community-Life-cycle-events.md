@@ -1,72 +1,89 @@
 ## Community Life cycle events
 Below are the events, which are published for community life cycle event and their data at the time of publishing
 
-### Event Type: 'newmemberadded'
+### Event Type: 'newcommunityadded'
 Sample JSON: 
 
      {
 	"domain":"wipro",
-        "username":"roshininasar",
-        "role":"mentor"
-	"event":"newmemberadded",
-	"body":1
+        "name": "name_of_community",
+        "avatar": "avatar_of_community",
+        "purpose": "purpose_of_community",
+        "template": "template_used",
+        "owner":"roshininasar",
+	"event":"newcommunityadded",
+        "ts": "<time stamp of the event>"
      }
 
-### Event Type:'newinvite'
+### Event Type: 'newmembersadded'
+Sample JSON: 
+
+     {
+	"domain":"wipro",
+	"event":"newmembersadded",
+	"members": [ { 'member': '', role: '' }, { 'member': '', role: '' } ],
+        "ts": "<time stamp of the event>"
+     }
+
+### Event Type:'newinvitees'
 Sample JSON:
 
      {
         "domain": "wipro", 
-        "event": "newinvite", 
-        "body": 2 
+        "event": "newinvitees", 
+        "invitees": [ { 'member': '', role: '' }, { 'member': '', role: '' } ],
+        "ts": "<time stamp of the event>"
      }
 
-### Event Type:'newrequests'
+### Event Type:'newjoinrequests'
 Sample JSON:
 
      {
 	 "domain": "wipro", 
-	 "event": "newrequests", 
-	 "body":1
+	 "event": "newjoinrequests", 
+	 "requester": [ 'email_of_requested_user', 'email_of_requested_user'],
+         "ts": "<time stamp of the event>"
      }
 
-### Event Type:'newtooladded'
+### Event Type:'newtoolsadded'
 Sample JSON:
 
      {
 	 "domain":"balajir",
-	 "event":"newtooladded",
-	 "body":3
+	 "event":"newtoolsadded",
+	 "tools": [ {'toolid': '', 'toolname': '', 'toolavatar': '' }, {'toolid': '', 'toolname': '', 'toolavatar': '' } ],
+         "ts": "<time stamp of the event>"
      }
 
-### Event Type:'removemember'
+### Event Type:'removemembers'
 Sample JSON:
 
      {   
          "domain":"wipro",
-         "username":"roshininasar",
-         "role":"mentor"
-	 "domain":"wipro",
-	 "event":"removemember",
-	 "body":1
+         "removedby":"roshininasar",
+	 "event":"removemembers",
+	 "members": [ { 'member': '', role: '' }, { 'member': '', role: '' } ],
+         "ts": "<time stamp of the event>"
      }
 
-### Event Type:'removetool'
+### Event Type:'removetools'
 Sample JSON:
 
      {
 	  "domain":"balaji",
-	   "event":"removetool",
-	   "body":1
+	   "event":"removetools",
+	   "tools": [ {'toolid': '', 'toolname': '', 'toolavatar': '' }, {'toolid': '', 'toolname': '', 'toolavatar': '' } ],
+           "ts": "<time stamp of the event>"
      }
 
-### Event Type:'rejectinvite'
+### Event Type:'rejectinvitees'
 Sample JSON:
 
     {
         "domain": "wipro", 
         "event": "rejectinvite", 
-        "body": 2 
+        "invitees": [ { 'member': '', role: '' }, { 'member': '', role: '' } ],
+        "ts": "<time stamp of the event>"
      }
 
 ### Event Type:'rejectrequests'
@@ -75,5 +92,6 @@ Sample JSON:
      {
         "domain": "wipro", 
         "event": "rejectrequests", 
-        "body": 1 
+        "requester": [ 'email_of_requested_user', 'email_of_requested_user'],
+        "ts": "<time stamp of the event>"
      }
