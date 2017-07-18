@@ -5,8 +5,8 @@
 | METHOD | API                                              | Desc                                     |
 |:--------------------------------------------|:--------------------------------------------|:-----------------------------------------------------------------------|
 | GET | /communitytools/**:domainname**/tools    |GET all tools and their actions and activity events for a given domain |
-| GET | /communitytools/**:domainname**/tools/**:toolid**    | GET all activity events for a given tool of a domain|                       
-| POST | /communitytools/**:domainname**/tools   | POST tools, actions and activity events for a particular domain|
+| GET | /communitytools/**:domainname**/tools/**:toolid**    | GET all details for a given tool of a domain|                       
+| POST | /communitytools/**:domainname**/tools   | POST tool name and id, actions, avatar and purpose for a particular domain|
 | PATCH |/communitytools/**:domainname**/tools/**:toolid**   | ADD actions for a given tool of a domain|                                                               
 | DELETE |/communitytools/**:domainname**/tools/**:toolid**    | DELETE a tool from a domain   |   
 | DELETE |/communitytools/**:domainname**/tools/**:toolid**/action/:**name**    | DELETE action of a tool from a domain   |  
@@ -14,7 +14,7 @@
        
 
 
-## 1.GET all tools and their actions and activity events for a given domain
+## 1.GET all tools and their details for a given domain
 ## URI
     HTTP GET /api/v1/communitytools/:domainname/tools
 
@@ -41,11 +41,6 @@
                 "read",
                 "share"
             ],
-            "activityevents": [
-                "like",
-                "newannouncement",
-                "remove"
-            ],
             "createdon": "2017-06-20T17:54:16.812Z",
             "updatedon": "2017-06-20T17:54:34.257Z",
             "toolname": "sermotool",
@@ -57,10 +52,6 @@
             "actions": [
                 "postmesage",
                 "read"
-            ],
-            "activityevents": [
-                "newannouncement",
-                "remove"
             ],
             "createdon": "2017-06-20T17:54:16.812Z",
             "updatedon": "2017-06-20T17:54:16.812Z",
@@ -81,7 +72,7 @@
         Code : 505 Internal Server error
         Content :{error: 'Internal Error occured'}
 
-## 2.GET all activity events for a given tool of a domain
+## 2.GET all details for a given tool of a domain
 ## URI
     HTTP GET /api/v1/communitytools/:domainname/tools/:toolid
 
@@ -110,11 +101,6 @@
                 "read",
                 "share"
             ],
-               "activityevents": [
-                "like",
-                "newannouncement",
-                "remove"
-            ],
             "toolname": "sermotool",
             "purpose": "this tool is for techincal",
             "avatar": "abc.jpg"
@@ -131,7 +117,7 @@
         Code : 505 Internal Server error
         Content :{error: 'Internal Error occured'}
 
-## 3. POST tools, actions and activity events for a particular domain
+## 3. POST tool name and id, actions, avatar and purpose events for a particular domain
 ## URI
     HTTP POST /api/v1/communitytools/:domainname/tools
 
@@ -145,8 +131,7 @@
       [
         {
     "toolId": "sermo",
-    "actions": ["postmesage", "read", "Likemessage", "edit", "share"],
-    "activityEvents": ["newannouncement", "like", "remove"],
+    "actions": ["postmesage", "read", "Likemessage", "edit", "share"],],
     "toolname" : "sermotool",
     "avatar" : "abc.jpg",
     "purpose" : "this tool is for the purpose technical
@@ -181,8 +166,7 @@
 
 ## Data Params
       {        
-     "action":"actionname",
-     "events":"eventname"
+     "action":"actionname"
     }
 ## Success Response:
 ##### Code : 202
