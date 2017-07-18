@@ -8,18 +8,18 @@ Please refer below links for standards
 
 Sample Message 
  
-		{
-			"domain": "domain name of the community",
-			"toolid": "tool in which the activity was executed",
-			"activitytype": "type of the activity, specifies what exactly was the activity about",
-			"actortype": "type of actor, specifies who exactly executed this activity",
-			"objecttype": "type of object, specifies the subject of the activity or is the real entity of the activity",
-			"ts": "when was this activity happened",
-			"payload": {
-				"will contain payload of the event information in w3c standard activity stream message format or similar to"
-			}
-			"refid": "Reference for community to know about the event it published, used for internal purpose"
+	{
+		"domain": "domain name of the community",
+		"toolid": "tool in which the activity was executed",
+		"activitytype": "type of the activity, specifies what exactly was the activity about",
+		"actortype": "type of actor, specifies who exactly executed this activity",
+		"objecttype": "type of object, specifies the subject of the activity or is the real entity of the activity",
+		"ts": "when was this activity happened",
+		"payload": {
+			"will contain payload of the event information in w3c standard activity stream message format or similar to"
 		}
+		"refid": "Reference for community to know about the event it published, used for internal purpose"
+	}
 
 Payload of Messages published are in accordance to w3c standard activity stream message specification
 
