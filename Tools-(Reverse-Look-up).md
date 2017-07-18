@@ -22,14 +22,12 @@
 ## Success Response:
 ##### Code : 200
 ##### Content : {
-    "tools": "WeMedUp",
-    "domain": 
-        
-            [
-                "engineer.blr",
-                "doctorscircle",
-                "painters.group"
-            ]
+    "toolid": "sermo",
+    "toolname": "sermotool",
+    "communities": [
+        "doctor.blr"
+    ]
+    }
         
  
 
