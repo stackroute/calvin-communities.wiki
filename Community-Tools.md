@@ -4,12 +4,11 @@
 
 | METHOD | API                                              | Desc                                     |
 |:--------------------------------------------|:--------------------------------------------|:-----------------------------------------------------------------------|
-| GET | /communitytools/**:domainname**/tools    |GET all tools and their actions and activity events for a given domain |
+| GET | /communitytools/**:domainname**/   |GET all tools and their actions and activity events for a given domain |
 | GET | /communitytools/**:domainname**/tools/**:toolid**    | GET all details for a given tool of a domain|                       
-| POST | /communitytools/**:domainname**/tools   | POST tool name and id, actions, avatar and purpose for a particular domain|
-| PATCH |/communitytools/**:domainname**/tools/**:toolid**   | ADD actions for a given tool of a domain|                                                               
-| DELETE |/communitytools/**:domainname**/tools/**:toolid**    | DELETE a tool from a domain   |   
-| DELETE |/communitytools/**:domainname**/tools/**:toolid**/action/:**name**    | DELETE action of a tool from a domain   |  
+| POST | /communitytools/**:domainname**/tools/**:toolid**   | POST tool name and id, actions, avatar and purpose for a particular domain|
+| PATCH |/communitytools/**:domainname**/tools/**:toolid**   | Edit details for a given tool of a domain|                                                               
+ 
                                
        
 
