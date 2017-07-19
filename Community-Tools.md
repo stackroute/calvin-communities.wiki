@@ -15,7 +15,7 @@
 
 ## 1.GET all tools and their details for a given domain
 ## URI
-    HTTP GET /api/v1/communitytools/:domainname/tools
+    HTTP GET /api/v1/communitytools/:domainname
 
 ## URI Params
   ### Required:
@@ -28,47 +28,34 @@
 
   ##### Code : 200
 
-   ##### Content : 
-    "domain": "writer.community",
+   ##### Content : {
+    "domain": "somedomain",
     "tools": [
         {
-            "toolid": "forum",
+            "toolid": "somdeid1",
             "actions": [
-                "Likemessage",
-                "edit",
-                "postmesage",
-                "read",
-                "share"
+                "action1",
+                "action3",
+                "action4",
+                "action5"
             ],
-            "createdon": "2017-06-20T17:54:16.812Z",
-            "updatedon": "2017-06-20T17:54:34.257Z",
-            "toolname": "sermotool",
-            "purpose": "this tool is for techincal",
-            "avatar": "abc.jpg"
-        },
-        {
-            "toolid": "quora",
-            "actions": [
-                "postmesage",
-                "read"
-            ],
-            "createdon": "2017-06-20T17:54:16.812Z",
-            "updatedon": "2017-06-20T17:54:16.812Z",
-            "toolname": "sermotool",
-            "purpose": "this tool is for techincal",
-            "avatar": "abc.jpg"
+            "createdon": "2017-07-19T12:01:26.857Z",
+            "updatedon": "2017-07-19T12:01:26.857Z",
+            "toolname": "sometool",
+            "purpose": "maybesomepurposeagain2",
+            "avatar": "somephoto.jpg"
         }
     ]
-    }
+}
+    
 
+     OR 
+     []
 ## Error Response
         Code :  400 Bad Request
-        Content : { error: 'Unexpected error occurred, please try again...!' }
+        Content : { error: 'Unexpected Error Occured' }
       OR
-        Code :  400 Bad Request
-        Content :{error:'Please enter a valid tool name'}
-      OR
-        Code : 505 Internal Server error
+        Code : 500 Internal Server error
         Content :{error: 'Internal Error occured'}
 
 ## 2.GET all details for a given tool of a domain
@@ -88,23 +75,34 @@
 ##### Code : 200
 
 ##### Content : {
-
-    {
-    "domain": "writer.community",
-    "toolid": "forum",
-    "data": [
-        {     "actions": [
-                "edit",
-                "likemessage",
-                "postmesage",
-                "read",
-                "share"
-            ],
-            "toolname": "sermotool",
-            "purpose": "this tool is for techincal",
-            "avatar": "abc.jpg"
+    "domain": "somedomain",
+    "toolid": "someid1",
+    "events": [
+        {
+            "eventid": "evid",
+            "eventname": "evname",
+            "description": "evdescription",
+            "activity": "somecommunityevent",
+            "metadata": "someurldatamaybe"
+        },
+        {
+            "eventid": "evid2",
+            "eventname": "evname2",
+            "description": "evdescriptiond2",
+            "activity": "somecommunityevent2",
+            "metadata": "someurldatamaybe2"
         }
-    ]
+    ],
+    "toolname": "sometool",
+    "avatar": "somephoto.jpg",
+    "toolurl": "abcdef.com/12345",
+    "actions": [
+        "action1",
+        "action3",
+        "action4",
+        "action5"
+    ],
+    "updatedon": "2017-07-19T12:01:26.857Z"
     }
 ## Error Response
         Code :  400 Bad Request
@@ -118,37 +116,53 @@
 
 ## 3. POST tool name and id, actions, avatar and purpose events for a particular domain
 ## URI
-    HTTP POST /api/v1/communitytools/:domainname/tools
+    HTTP POST /api/v1/communitytools/:domainname/tools/:toolid
 
 
 
 ## URI Params
   ## Required:
-      domainname[text]
+      domainname[text] toolname[text]
 
 ## Data Params
-      [
-        {
-    "toolId": "sermo",
-    "actions": ["postmesage", "read", "Likemessage", "edit", "share"],
-    "toolname" : "sermotool",
-    "avatar" : "abc.jpg",
-    "purpose" : "this tool is for the purpose technical"
-     }
-     ]
+      {
+	"toolname":"sometool",
+	"avatar":"somephoto.jpg",
+	"toolurl":"abcdef.com/12345",
+	"purpose": "maybesomepurposeagain2",
+	"actions": ["action1","action3", "action4","action5"],
+	"events":[{
+		"eventid":"evid",
+		 "eventname": "evname",
+		 "description": "evdescdddripdtion",
+		 "activity":"somecommunityevent",
+		 "actor":"some actor",
+		 "object": "new object",
+		 "metadata": "someurldatamaybe"
+	},{
+		"eventid":"evid2",
+		 "eventname": "evname2",
+		 "description": "evdescriptiond2",
+		 "activity":"somecommunityevent2",
+		 "actor":"some actor2",
+		 "object": "new object2",
+		 "metadata": "someurldatamaybe2"
+	}
+		]
+	
+	
+    }
 
 ## Success Response:
 ##### Code : 201
 
-##### Content  : {message:'tool created'}
+##### Content  : {jwt token will be returned back}
 
 ## Error Response
         Code :  400 Bad Request
         Content : { error: 'Unexpected error occurred, please try again...!' }
       OR
-        Code :  400 Bad Request
-        Content :{error:'Tool exists!!'}
-      OR
+        
         Code : 505 Internal Server error
         Content :{error: 'Internal Error occured'}
 
@@ -164,79 +178,35 @@
       toolid[text]
 
 ## Data Params
-      {        
-     "action":"actionname"
+      {
+	"toolname":"sometool",
+	"avatar":"somephoto.jpg",
+	"toolurl":"abcdef.com/12345",
+	"purpose": "maybesomepurposeagain2",
+	"actions": ["action1","action3", "action4","action5"],
+	"events":[{
+		"eventid":"evid",
+		 "eventname": "evname",
+		 "description": "evdescdddripdtion",
+		 "activity":"somecommunityevent",
+		 "actor":"some actor",
+		 "object": "new object",
+		 "metadata": "someurldatamaybe"
+	},{
+		"eventid":"evid2",
+		 "eventname": "evname2",
+		 "description": "evdescriptiond2",
+		 "activity":"somecommunityevent2",
+		 "actor":"some actor2",
+		 "object": "new object2",
+		 "metadata": "someurldatamaybe2"
+	}
+		]
+	
+	
     }
 ## Success Response:
 ##### Code : 202
 
-##### Content   : {message:'Tool modified'}
+##### Content   : {jwt token returned}
 
-## Error Response
-        Code :  400 Bad Request
-        Content : { error: 'Unexpected error occurred, please try again...!' }
-      OR
-        Code :  400 Bad Request
-        Content :{error:'Please enter a valid domain and tool name'}
-      OR
-        Code : 505 Internal Server error
-        Content :{error: 'Internal Error occured'}
-
-
-
-## 5. DELETE a tool from a domain
-## URI
-    HTTP DELETE  /api/v1/communitytools/:domainname/tools/:toolid
-
-
-## URI Params
-  ## Required:
-      domainname[text]
-      toolid[text]
-
-## Data Params
-     None
-
-## Success Response:
-##### Code : 200
-
-##### Content  : {message:'deleted'}
-
-## Error Response
-        Code :  400 Bad Request
-        Content : { error: 'Unexpected error occurred, please try again...!' }
-      OR
-        Code :  400 Bad Request
-        Content :{error:'Please enter a valid tool name'}
-      OR
-        Code : 505 Internal Server error
-        Content :{error: 'Internal Error occured'}
-
-## 6. DELETE action of a tool from a domain
-## URI
-    HTTP DELETE  /api/v1/communitytools/:domainname/tools/:toolid/action/:name
-
-
-## URI Params
-  ## Required:
-      domainname[text]
-      toolid[text]
-      name[text]
-
-## Data Params
-     None
-
-## Success Response:
-##### Code : 200
-
-##### Content  : {message:'action deleted'}
-
-## Error Response
-        Code :  400 Bad Request
-        Content : { error: 'Unexpected error occurred, please try again...!' }
-      OR
-        Code :  400 Bad Request
-        Content :{error:'Please enter a valid tool name'}
-      OR
-        Code : 505 Internal Server error
-        Content :{error: 'Internal Error occured'}
