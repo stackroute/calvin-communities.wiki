@@ -41,7 +41,7 @@ Sample JSON:
      {
 	 "domain": "wipro", 
 	 "event": "newjoinrequests", 
-	 "requester": [ 'email_of_requested_user', 'email_of_requested_user'],
+	 "requester": 'email_of_requested_user',
          "ts": "<time stamp of the event>"
      }
 
@@ -82,7 +82,7 @@ Sample JSON:
     {
         "domain": "wipro", 
         "event": "rejectinvite", 
-        "invitees": [ { 'member': '', role: '' }, { 'member': '', role: '' } ],
+        "invitees": member,
         "ts": "<time stamp of the event>"
      }
 
