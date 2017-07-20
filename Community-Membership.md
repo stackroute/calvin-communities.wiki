@@ -34,7 +34,7 @@ Gives details
                         "domain" : "wipro.chnn",
                  "MemberDetails" : [
                                      {
-                                       "username" : "Keerthana_n@gmail.com",
+                                       "username" : "keerthana_n@gmail.com",
                                            "role" : "full-stack-developer"
                                       },
                                       {
@@ -78,7 +78,7 @@ Gives details
  ### Content : 
                [
                 {
-                  "username" : "Keerthana_n@gmail.com",
+                  "username" : "keerthana_n@gmail.com",
                   "role"     : "Admin"
                 },
                 {
@@ -145,7 +145,7 @@ Gives details
  ### Content : 
                [
                 {
-                  "username" : "Keerthana_n@gmail.com",
+                  "username" : "keerthana_n@gmail.com",
                   "role"     : "Admin"
                 },
                 {
@@ -210,7 +210,7 @@ Gives details
  ### Content : 
                [
                 {
-                  "username" : "Keerthana_n@gmail.com"
+                  "username" : "keerthana_n@gmail.com"
                 },
                 {
                   "username" : "aravindhchandran@gmail.com"
