@@ -34,11 +34,11 @@ Gives details
                         "domain" : "wipro.chnn",
                  "MemberDetails" : [
                                      {
-                                       "username" : "Keerthi",
+                                       "username" : "Keerthana_n@gmail.com",
                                            "role" : "full-stack-developer"
                                       },
                                       {
-                                        "username" : "Aravindh",
+                                        "username" : "aravindhchandran@gmail.com",
                                             "role" : "digital-developer"
                                        }
                                    ]
@@ -78,11 +78,11 @@ Gives details
  ### Content : 
                [
                 {
-                  "username" : "Aravindh",
+                  "username" : "Keerthana_n@gmail.com",
                   "role"     : "Admin"
                 },
                 {
-                  "username" : "Ashok",
+                  "username" : "aravindhchandran@gmail.com",
                    "role"     : "Moderator"
                  }
                ]
@@ -145,11 +145,11 @@ Gives details
  ### Content : 
                [
                 {
-                  "username" : "Aravindh",
+                  "username" : "Keerthana_n@gmail.com",
                   "role"     : "Admin"
                 },
                 {
-                  "username" : "Ashok",
+                  "username" : "aravindhchandran@gmail.com",
                    "role"     : "Moderator"
                  }
                ]
@@ -210,10 +210,10 @@ Gives details
  ### Content : 
                [
                 {
-                  "username" : "Aravindh"
+                  "username" : "Keerthana_n@gmail.com"
                 },
                 {
-                  "username" : "Ashok"
+                  "username" : "aravindhchandran@gmail.com"
                  }
                ]
 
